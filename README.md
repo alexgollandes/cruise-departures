@@ -1,5 +1,7 @@
 # Cruise departures by port and month
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25100300.svg)](https://doi.org/10.5281/zenodo.25100300) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+
 **Open dataset:** how many ocean cruises leave each of **60 departure ports** in every month of the year, split by cruise length and destination region — **12,430 departures** over a 12‑month window.
 
 Maintained by [Reislite](https://reislite.com/), an independent cruise guide in 8 languages. The same data powers the interactive [Cruise Finder](https://reislite.com/travel/cruise-finder/) (also in [Dutch](https://reislite.com/nl/reizen/cruisezoeker/), [German](https://reislite.com/de/reisen/kreuzfahrt-finder/), [French](https://reislite.com/fr/voyages/trouver-une-croisiere/), [Spanish](https://reislite.com/es/viajes/buscador-de-cruceros/), [Portuguese](https://reislite.com/pt/viagens/buscador-de-cruzeiros/), [Russian](https://reislite.com/ru/puteshestvennikam/podbor-kruiza/) and [Chinese](https://reislite.com/zh/travel/cruise-finder/)).
@@ -96,7 +98,7 @@ Found a mistake or a missing port? [Open an issue](../../issues) or write via th
 
 The data is published under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0). You may copy, share and adapt it, also commercially, as long as you credit the source:
 
-> Cruise departures by port and month — Reislite, [reislite.com](https://reislite.com/)
+> Reislite (2026). *Cruise departures by port and month* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25100300 — [reislite.com](https://reislite.com/)
 
 Please link to [reislite.com](https://reislite.com/) when you use the data on a website. GitHub’s **“Cite this repository”** button (right side of this page) gives the citation in APA and BibTeX.
 
