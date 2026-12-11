@@ -1,0 +1,13 @@
+{
+  "title": "Cruise departures by port and month",
+  "upload_type": "dataset",
+  "description": "<p>Open dataset: how many ocean cruises leave each of 60 departure ports in every month of the year, split by cruise length (2–5, 6–9, 10–14 and 15+ nights), round trips and destination region. 12,430 departures over a 12-month window, refreshed monthly.</p><p>Maintained by <a href=\"https://reislite.com/\">Reislite</a>, an independent cruise guide in 8 languages. The same data powers the interactive <a href=\"https://reislite.com/travel/cruise-finder/\">Reislite Cruise Finder</a>.</p>",
+  "creators": [{"name": "Reislite"}],
+  "license": "cc-by-4.0",
+  "keywords": ["cruises", "cruise ports", "cruise tourism", "travel", "open data", "seasonality"],
+  "related_identifiers": [
+    {"identifier": "https://reislite.com/", "relation": "isDocumentedBy", "resource_type": "publication-other"},
+    {"identifier": "https://reislite.com/travel/cruise-finder/", "relation": "isSupplementTo", "resource_type": "publication-other"}
+  ],
+  "language": "eng"
+}
