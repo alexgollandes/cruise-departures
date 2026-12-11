@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below and link to https://reislite.com."
 title: "Cruise departures by port and month"
 type: dataset
-doi: "10.5281/zenodo.25100300"
+doi: "10.5281/zenodo.25100299"
 authors:
   - name: "Reislite"
     website: "https://reislite.com"
@@ -16,6 +16,6 @@ keywords:
   - open data
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25100300"
+    value: "10.5281/zenodo.25100299"
     description: "Zenodo archive"
 date-released: "2026-12-11"
