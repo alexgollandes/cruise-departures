@@ -1,0 +1,125 @@
+{
+  "name": "cruise-departures",
+  "title": "Cruise departures by port and month",
+  "homepage": "https://reislite.com/travel/cruise-finder/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reislite",
+      "path": "https://reislite.com"
+    }
+  ],
+  "created": "2026-12-11",
+  "resources": [
+    {
+      "name": "departures_by_port_month",
+      "path": "data/departures_by_port_month.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "port_id",
+            "type": "string"
+          },
+          {
+            "name": "port_name",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "month",
+            "type": "integer"
+          },
+          {
+            "name": "month_name",
+            "type": "string"
+          },
+          {
+            "name": "departures",
+            "type": "integer"
+          },
+          {
+            "name": "nights_2_5",
+            "type": "integer"
+          },
+          {
+            "name": "nights_6_9",
+            "type": "integer"
+          },
+          {
+            "name": "nights_10_14",
+            "type": "integer"
+          },
+          {
+            "name": "nights_15_plus",
+            "type": "integer"
+          },
+          {
+            "name": "round_trips",
+            "type": "integer"
+          },
+          {
+            "name": "regions",
+            "type": "string",
+            "description": "region_id:count pairs separated by semicolons"
+          },
+          {
+            "name": "main_region",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ports",
+      "path": "data/ports.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "port_id",
+            "type": "string"
+          },
+          {
+            "name": "port_name",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "latitude",
+            "type": "number"
+          },
+          {
+            "name": "longitude",
+            "type": "number"
+          },
+          {
+            "name": "departures_per_year",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "regions",
+      "path": "data/regions.csv",
+      "format": "csv"
+    }
+  ]
+}

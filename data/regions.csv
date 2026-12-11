@@ -1,0 +1,19 @@
+region_id,region_name,description,season_jan,season_feb,season_mar,season_apr,season_may,season_jun,season_jul,season_aug,season_sep,season_oct,season_nov,season_dec
+med-west,Western Mediterranean,"Spain, France, Italy and Malta, usually on 7-night round trips.",shoulder,shoulder,shoulder,good,best,best,good,good,best,best,shoulder,shoulder
+med-east,"Greece, Turkey and the Adriatic","Greek islands, Croatia, Montenegro and Turkey.",off,off,good,good,best,best,good,good,best,best,shoulder,off
+canaries,Canary Islands and Madeira,"Mild winter sun, usually 7-night island loops.",best,best,best,good,off,off,off,off,off,good,best,best
+norway,Norwegian fjords,Fjords and coastal towns; the long light of summer.,off,off,off,shoulder,good,best,best,best,good,shoulder,off,off
+baltic,Baltic Sea,"Copenhagen, Stockholm, Helsinki, Tallinn and Riga.",off,off,off,off,good,good,best,best,good,off,off,off
+north-eu,British Isles and Western Europe,Short and longer trips along the North Sea and Atlantic coast.,shoulder,shoulder,shoulder,good,best,best,best,best,best,good,shoulder,shoulder
+iceland,Iceland and Greenland,Long summer voyages to the far north.,off,off,off,off,off,good,best,best,good,off,off,off
+transat,Transatlantic crossings,One-way voyages between Europe and the Americas when ships change season.,off,off,good,best,good,off,off,off,off,good,good,shoulder
+caribbean,Caribbean and Bahamas,"Islands, beaches and private islands, from short trips to a week or more.",best,best,best,best,good,good,good,shoulder,shoulder,shoulder,good,best
+alaska,Alaska,"Glaciers, the Inside Passage and wildlife.",off,off,off,off,off,best,best,best,good,off,off,off
+canada,Canada and New England,Coastal towns and autumn colours; often with Bermuda.,off,off,off,off,good,good,good,good,good,best,best,off
+mex-pac,Mexican Riviera and Baja,"Cabo San Lucas, Ensenada and Puerto Vallarta.",best,best,best,best,good,good,good,shoulder,shoulder,shoulder,best,best
+hawaii,Hawaii,"The islands from Honolulu, or long voyages from the US West Coast.",good,good,good,good,good,good,good,good,good,good,good,good
+south-am,"Brazil, Uruguay and Argentina",Summer cruises along the coast of South America.,best,best,best,good,off,off,off,off,off,off,good,best
+japan,"Japan, Korea and Taiwan","Cities, temples and islands; spring blossom and autumn colours.",off,off,best,best,best,good,good,good,best,best,best,off
+asia-se,Southeast Asia,"Thailand, Malaysia and Vietnam, often from Singapore.",best,best,best,good,shoulder,shoulder,shoulder,shoulder,shoulder,shoulder,good,best
+australia,Australia and the South Pacific,"The east coast of Australia, New Caledonia, Vanuatu and Fiji.",best,best,best,good,shoulder,shoulder,shoulder,shoulder,shoulder,good,best,best
+africa,Southern Africa,Short cruises to Mozambique from Durban.,best,best,best,shoulder,off,off,off,off,off,off,shoulder,best

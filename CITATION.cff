@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to https://reislite.com."
+title: "Cruise departures by port and month"
+type: dataset
+authors:
+  - name: "Reislite"
+    website: "https://reislite.com"
+repository-code: "https://github.com/alexgollandes/cruise-departures"
+url: "https://reislite.com/travel/cruise-finder/"
+license: CC-BY-4.0
+keywords:
+  - cruises
+  - cruise ports
+  - travel
+  - open data
+date-released: "2026-12-11"

@@ -1,0 +1,439 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 620" width="894" font-family="Helvetica,Arial,sans-serif">
+<rect width="894" height="620" fill="#FBFAF6"/>
+<text x="20" y="32" font-size="20" font-weight="700" fill="#0B1F3A">Ocean cruise departures by region and month</text>
+<text x="20" y="54" font-size="13" fill="#54606c">12,430 departures from 60 ports over 12 months · darker = more sailings · reislite.com</text>
+<text x="276.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Jan</text>
+<text x="328.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Feb</text>
+<text x="380.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Mar</text>
+<text x="432.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Apr</text>
+<text x="484.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">May</text>
+<text x="536.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Jun</text>
+<text x="588.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Jul</text>
+<text x="640.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Aug</text>
+<text x="692.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Sep</text>
+<text x="744.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Oct</text>
+<text x="796.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Nov</text>
+<text x="848.0" y="84" font-size="12" text-anchor="middle" fill="#54606c">Dec</text>
+<text x="240" y="109" font-size="13" text-anchor="end" fill="#0B1F3A">Caribbean and Bahamas</text>
+<rect x="251" y="93" width="50" height="24" rx="3" fill="#0b1f3a"><title>Caribbean and Bahamas · Jan: 558</title></rect>
+<text x="276.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">558</text>
+<rect x="303" y="93" width="50" height="24" rx="3" fill="#1a2e47"><title>Caribbean and Bahamas · Feb: 482</title></rect>
+<text x="328.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">482</text>
+<rect x="355" y="93" width="50" height="24" rx="3" fill="#172b44"><title>Caribbean and Bahamas · Mar: 498</title></rect>
+<text x="380.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">498</text>
+<rect x="407" y="93" width="50" height="24" rx="3" fill="#374960"><title>Caribbean and Bahamas · Apr: 355</title></rect>
+<text x="432.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">355</text>
+<rect x="459" y="93" width="50" height="24" rx="3" fill="#45566b"><title>Caribbean and Bahamas · May: 302</title></rect>
+<text x="484.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">302</text>
+<rect x="511" y="93" width="50" height="24" rx="3" fill="#4d5e72"><title>Caribbean and Bahamas · Jun: 271</title></rect>
+<text x="536.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">271</text>
+<rect x="563" y="93" width="50" height="24" rx="3" fill="#45566b"><title>Caribbean and Bahamas · Jul: 301</title></rect>
+<text x="588.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">301</text>
+<rect x="615" y="93" width="50" height="24" rx="3" fill="#495b6f"><title>Caribbean and Bahamas · Aug: 285</title></rect>
+<text x="640.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">285</text>
+<rect x="667" y="93" width="50" height="24" rx="3" fill="#536477"><title>Caribbean and Bahamas · Sep: 252</title></rect>
+<text x="692.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">252</text>
+<rect x="719" y="93" width="50" height="24" rx="3" fill="#425368"><title>Caribbean and Bahamas · Oct: 314</title></rect>
+<text x="744.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">314</text>
+<rect x="771" y="93" width="50" height="24" rx="3" fill="#1a2d47"><title>Caribbean and Bahamas · Nov: 485</title></rect>
+<text x="796.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">485</text>
+<rect x="823" y="93" width="50" height="24" rx="3" fill="#162943"><title>Caribbean and Bahamas · Dec: 505</title></rect>
+<text x="848.0" y="109" font-size="11" text-anchor="middle" fill="#ffffff">505</text>
+<text x="240" y="135" font-size="13" text-anchor="end" fill="#0B1F3A">Western Mediterranean</text>
+<rect x="251" y="119" width="50" height="24" rx="3" fill="#8a98a6"><title>Western Mediterranean · Jan: 99</title></rect>
+<text x="276.0" y="135" font-size="11" text-anchor="middle" fill="#0B1F3A">99</text>
+<rect x="303" y="119" width="50" height="24" rx="3" fill="#909dab"><title>Western Mediterranean · Feb: 87</title></rect>
+<text x="328.0" y="135" font-size="11" text-anchor="middle" fill="#0B1F3A">87</text>
+<rect x="355" y="119" width="50" height="24" rx="3" fill="#7d8c9b"><title>Western Mediterranean · Mar: 128</title></rect>
+<text x="380.0" y="135" font-size="11" text-anchor="middle" fill="#0B1F3A">128</text>
+<rect x="407" y="119" width="50" height="24" rx="3" fill="#687889"><title>Western Mediterranean · Apr: 185</title></rect>
+<text x="432.0" y="135" font-size="11" text-anchor="middle" fill="#ffffff">185</text>
+<rect x="459" y="119" width="50" height="24" rx="3" fill="#536477"><title>Western Mediterranean · May: 252</title></rect>
+<text x="484.0" y="135" font-size="11" text-anchor="middle" fill="#ffffff">252</text>
+<rect x="511" y="119" width="50" height="24" rx="3" fill="#607082"><title>Western Mediterranean · Jun: 208</title></rect>
+<text x="536.0" y="135" font-size="11" text-anchor="middle" fill="#ffffff">208</text>
+<rect x="563" y="119" width="50" height="24" rx="3" fill="#58697c"><title>Western Mediterranean · Jul: 233</title></rect>
+<text x="588.0" y="135" font-size="11" text-anchor="middle" fill="#ffffff">233</text>
+<rect x="615" y="119" width="50" height="24" rx="3" fill="#5c6c7f"><title>Western Mediterranean · Aug: 222</title></rect>
+<text x="640.0" y="135" font-size="11" text-anchor="middle" fill="#ffffff">222</text>
+<rect x="667" y="119" width="50" height="24" rx="3" fill="#556679"><title>Western Mediterranean · Sep: 243</title></rect>
+<text x="692.0" y="135" font-size="11" text-anchor="middle" fill="#ffffff">243</text>
+<rect x="719" y="119" width="50" height="24" rx="3" fill="#596a7d"><title>Western Mediterranean · Oct: 230</title></rect>
+<text x="744.0" y="135" font-size="11" text-anchor="middle" fill="#ffffff">230</text>
+<rect x="771" y="119" width="50" height="24" rx="3" fill="#738292"><title>Western Mediterranean · Nov: 155</title></rect>
+<text x="796.0" y="135" font-size="11" text-anchor="middle" fill="#0B1F3A">155</text>
+<rect x="823" y="119" width="50" height="24" rx="3" fill="#8391a0"><title>Western Mediterranean · Dec: 115</title></rect>
+<text x="848.0" y="135" font-size="11" text-anchor="middle" fill="#0B1F3A">115</text>
+<text x="240" y="161" font-size="13" text-anchor="end" fill="#0B1F3A">Greece, Turkey and the Adriatic</text>
+<rect x="251" y="145" width="50" height="24" rx="3" fill="#bfcad3"><title>Greece, Turkey and the Adriatic · Jan: 18</title></rect>
+<text x="276.0" y="161" font-size="11" text-anchor="middle" fill="#0B1F3A">18</text>
+<rect x="303" y="145" width="50" height="24" rx="3" fill="#c6d1d9"><title>Greece, Turkey and the Adriatic · Feb: 12</title></rect>
+<text x="328.0" y="161" font-size="11" text-anchor="middle" fill="#0B1F3A">12</text>
+<rect x="355" y="145" width="50" height="24" rx="3" fill="#a2afba"><title>Greece, Turkey and the Adriatic · Mar: 54</title></rect>
+<text x="380.0" y="161" font-size="11" text-anchor="middle" fill="#0B1F3A">54</text>
+<rect x="407" y="145" width="50" height="24" rx="3" fill="#8694a2"><title>Greece, Turkey and the Adriatic · Apr: 108</title></rect>
+<text x="432.0" y="161" font-size="11" text-anchor="middle" fill="#0B1F3A">108</text>
+<rect x="459" y="145" width="50" height="24" rx="3" fill="#657587"><title>Greece, Turkey and the Adriatic · May: 193</title></rect>
+<text x="484.0" y="161" font-size="11" text-anchor="middle" fill="#ffffff">193</text>
+<rect x="511" y="145" width="50" height="24" rx="3" fill="#6a798a"><title>Greece, Turkey and the Adriatic · Jun: 180</title></rect>
+<text x="536.0" y="161" font-size="11" text-anchor="middle" fill="#ffffff">180</text>
+<rect x="563" y="145" width="50" height="24" rx="3" fill="#6a7a8b"><title>Greece, Turkey and the Adriatic · Jul: 179</title></rect>
+<text x="588.0" y="161" font-size="11" text-anchor="middle" fill="#ffffff">179</text>
+<rect x="615" y="145" width="50" height="24" rx="3" fill="#677788"><title>Greece, Turkey and the Adriatic · Aug: 188</title></rect>
+<text x="640.0" y="161" font-size="11" text-anchor="middle" fill="#ffffff">188</text>
+<rect x="667" y="145" width="50" height="24" rx="3" fill="#6f7e8f"><title>Greece, Turkey and the Adriatic · Sep: 166</title></rect>
+<text x="692.0" y="161" font-size="11" text-anchor="middle" fill="#0B1F3A">166</text>
+<rect x="719" y="145" width="50" height="24" rx="3" fill="#657587"><title>Greece, Turkey and the Adriatic · Oct: 193</title></rect>
+<text x="744.0" y="161" font-size="11" text-anchor="middle" fill="#ffffff">193</text>
+<rect x="771" y="145" width="50" height="24" rx="3" fill="#a1aeba"><title>Greece, Turkey and the Adriatic · Nov: 55</title></rect>
+<text x="796.0" y="161" font-size="11" text-anchor="middle" fill="#0B1F3A">55</text>
+<rect x="823" y="145" width="50" height="24" rx="3" fill="#bcc7d0"><title>Greece, Turkey and the Adriatic · Dec: 21</title></rect>
+<text x="848.0" y="161" font-size="11" text-anchor="middle" fill="#0B1F3A">21</text>
+<text x="240" y="187" font-size="13" text-anchor="end" fill="#0B1F3A">Alaska</text>
+<rect x="251" y="171" width="50" height="24" rx="3" fill="#d9e3e9"><title>Alaska · Jan: 2</title></rect>
+<text x="276.0" y="187" font-size="11" text-anchor="middle" fill="#0B1F3A">2</text>
+<rect x="303" y="171" width="50" height="24" rx="3" fill="#F5F1E9"><title>Alaska · Feb: 0</title></rect>
+<rect x="355" y="171" width="50" height="24" rx="3" fill="#dde7ec"><title>Alaska · Mar: 1</title></rect>
+<text x="380.0" y="187" font-size="11" text-anchor="middle" fill="#0B1F3A">1</text>
+<rect x="407" y="171" width="50" height="24" rx="3" fill="#bdc8d1"><title>Alaska · Apr: 20</title></rect>
+<text x="432.0" y="187" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="459" y="171" width="50" height="24" rx="3" fill="#627284"><title>Alaska · May: 204</title></rect>
+<text x="484.0" y="187" font-size="11" text-anchor="middle" fill="#ffffff">204</text>
+<rect x="511" y="171" width="50" height="24" rx="3" fill="#5b6c7e"><title>Alaska · Jun: 224</title></rect>
+<text x="536.0" y="187" font-size="11" text-anchor="middle" fill="#ffffff">224</text>
+<rect x="563" y="171" width="50" height="24" rx="3" fill="#516175"><title>Alaska · Jul: 260</title></rect>
+<text x="588.0" y="187" font-size="11" text-anchor="middle" fill="#ffffff">260</text>
+<rect x="615" y="171" width="50" height="24" rx="3" fill="#59697c"><title>Alaska · Aug: 232</title></rect>
+<text x="640.0" y="187" font-size="11" text-anchor="middle" fill="#ffffff">232</text>
+<rect x="667" y="171" width="50" height="24" rx="3" fill="#81909e"><title>Alaska · Sep: 118</title></rect>
+<text x="692.0" y="187" font-size="11" text-anchor="middle" fill="#0B1F3A">118</text>
+<rect x="719" y="171" width="50" height="24" rx="3" fill="#d3dee4"><title>Alaska · Oct: 4</title></rect>
+<text x="744.0" y="187" font-size="11" text-anchor="middle" fill="#0B1F3A">4</text>
+<rect x="771" y="171" width="50" height="24" rx="3" fill="#dde7ec"><title>Alaska · Nov: 1</title></rect>
+<text x="796.0" y="187" font-size="11" text-anchor="middle" fill="#0B1F3A">1</text>
+<rect x="823" y="171" width="50" height="24" rx="3" fill="#F5F1E9"><title>Alaska · Dec: 0</title></rect>
+<text x="240" y="213" font-size="13" text-anchor="end" fill="#0B1F3A">Mexican Riviera and Baja</text>
+<rect x="251" y="197" width="50" height="24" rx="3" fill="#a0adb9"><title>Mexican Riviera and Baja · Jan: 57</title></rect>
+<text x="276.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">57</text>
+<rect x="303" y="197" width="50" height="24" rx="3" fill="#a9b6c0"><title>Mexican Riviera and Baja · Feb: 43</title></rect>
+<text x="328.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">43</text>
+<rect x="355" y="197" width="50" height="24" rx="3" fill="#a4b1bc"><title>Mexican Riviera and Baja · Mar: 51</title></rect>
+<text x="380.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">51</text>
+<rect x="407" y="197" width="50" height="24" rx="3" fill="#a0adb9"><title>Mexican Riviera and Baja · Apr: 57</title></rect>
+<text x="432.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">57</text>
+<rect x="459" y="197" width="50" height="24" rx="3" fill="#bbc7cf"><title>Mexican Riviera and Baja · May: 22</title></rect>
+<text x="484.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">22</text>
+<rect x="511" y="197" width="50" height="24" rx="3" fill="#bdc8d1"><title>Mexican Riviera and Baja · Jun: 20</title></rect>
+<text x="536.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="563" y="197" width="50" height="24" rx="3" fill="#bcc7d0"><title>Mexican Riviera and Baja · Jul: 21</title></rect>
+<text x="588.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">21</text>
+<rect x="615" y="197" width="50" height="24" rx="3" fill="#bbc7cf"><title>Mexican Riviera and Baja · Aug: 22</title></rect>
+<text x="640.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">22</text>
+<rect x="667" y="197" width="50" height="24" rx="3" fill="#b1bdc7"><title>Mexican Riviera and Baja · Sep: 33</title></rect>
+<text x="692.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">33</text>
+<rect x="719" y="197" width="50" height="24" rx="3" fill="#9ba9b5"><title>Mexican Riviera and Baja · Oct: 65</title></rect>
+<text x="744.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">65</text>
+<rect x="771" y="197" width="50" height="24" rx="3" fill="#adb9c3"><title>Mexican Riviera and Baja · Nov: 38</title></rect>
+<text x="796.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">38</text>
+<rect x="823" y="197" width="50" height="24" rx="3" fill="#a3b0bb"><title>Mexican Riviera and Baja · Dec: 53</title></rect>
+<text x="848.0" y="213" font-size="11" text-anchor="middle" fill="#0B1F3A">53</text>
+<text x="240" y="239" font-size="13" text-anchor="end" fill="#0B1F3A">Brazil, Uruguay and Argentina</text>
+<rect x="251" y="223" width="50" height="24" rx="3" fill="#9aa8b4"><title>Brazil, Uruguay and Argentina · Jan: 67</title></rect>
+<text x="276.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">67</text>
+<rect x="303" y="223" width="50" height="24" rx="3" fill="#9daab6"><title>Brazil, Uruguay and Argentina · Feb: 62</title></rect>
+<text x="328.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">62</text>
+<rect x="355" y="223" width="50" height="24" rx="3" fill="#a2afba"><title>Brazil, Uruguay and Argentina · Mar: 54</title></rect>
+<text x="380.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">54</text>
+<rect x="407" y="223" width="50" height="24" rx="3" fill="#c0ccd4"><title>Brazil, Uruguay and Argentina · Apr: 17</title></rect>
+<text x="432.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<rect x="459" y="223" width="50" height="24" rx="3" fill="#c0ccd4"><title>Brazil, Uruguay and Argentina · May: 17</title></rect>
+<text x="484.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<rect x="511" y="223" width="50" height="24" rx="3" fill="#c6d1d9"><title>Brazil, Uruguay and Argentina · Jun: 12</title></rect>
+<text x="536.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">12</text>
+<rect x="563" y="223" width="50" height="24" rx="3" fill="#c6d1d9"><title>Brazil, Uruguay and Argentina · Jul: 12</title></rect>
+<text x="588.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">12</text>
+<rect x="615" y="223" width="50" height="24" rx="3" fill="#bdc8d1"><title>Brazil, Uruguay and Argentina · Aug: 20</title></rect>
+<text x="640.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="667" y="223" width="50" height="24" rx="3" fill="#c1cdd5"><title>Brazil, Uruguay and Argentina · Sep: 16</title></rect>
+<text x="692.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">16</text>
+<rect x="719" y="223" width="50" height="24" rx="3" fill="#b8c4cd"><title>Brazil, Uruguay and Argentina · Oct: 25</title></rect>
+<text x="744.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">25</text>
+<rect x="771" y="223" width="50" height="24" rx="3" fill="#b2bec7"><title>Brazil, Uruguay and Argentina · Nov: 32</title></rect>
+<text x="796.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">32</text>
+<rect x="823" y="223" width="50" height="24" rx="3" fill="#9facb8"><title>Brazil, Uruguay and Argentina · Dec: 59</title></rect>
+<text x="848.0" y="239" font-size="11" text-anchor="middle" fill="#0B1F3A">59</text>
+<text x="240" y="265" font-size="13" text-anchor="end" fill="#0B1F3A">British Isles and Western Europe</text>
+<rect x="251" y="249" width="50" height="24" rx="3" fill="#bac6ce"><title>British Isles and Western Europe · Jan: 23</title></rect>
+<text x="276.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">23</text>
+<rect x="303" y="249" width="50" height="24" rx="3" fill="#bdc8d1"><title>British Isles and Western Europe · Feb: 20</title></rect>
+<text x="328.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="355" y="249" width="50" height="24" rx="3" fill="#bcc7d0"><title>British Isles and Western Europe · Mar: 21</title></rect>
+<text x="380.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">21</text>
+<rect x="407" y="249" width="50" height="24" rx="3" fill="#b5c1ca"><title>British Isles and Western Europe · Apr: 28</title></rect>
+<text x="432.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">28</text>
+<rect x="459" y="249" width="50" height="24" rx="3" fill="#b1bdc7"><title>British Isles and Western Europe · May: 33</title></rect>
+<text x="484.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">33</text>
+<rect x="511" y="249" width="50" height="24" rx="3" fill="#b9c5cd"><title>British Isles and Western Europe · Jun: 24</title></rect>
+<text x="536.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">24</text>
+<rect x="563" y="249" width="50" height="24" rx="3" fill="#b7c3cc"><title>British Isles and Western Europe · Jul: 26</title></rect>
+<text x="588.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">26</text>
+<rect x="615" y="249" width="50" height="24" rx="3" fill="#acb9c3"><title>British Isles and Western Europe · Aug: 39</title></rect>
+<text x="640.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">39</text>
+<rect x="667" y="249" width="50" height="24" rx="3" fill="#b4c0ca"><title>British Isles and Western Europe · Sep: 29</title></rect>
+<text x="692.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">29</text>
+<rect x="719" y="249" width="50" height="24" rx="3" fill="#b4c0ca"><title>British Isles and Western Europe · Oct: 29</title></rect>
+<text x="744.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">29</text>
+<rect x="771" y="249" width="50" height="24" rx="3" fill="#b6c2cb"><title>British Isles and Western Europe · Nov: 27</title></rect>
+<text x="796.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">27</text>
+<rect x="823" y="249" width="50" height="24" rx="3" fill="#bbc7cf"><title>British Isles and Western Europe · Dec: 22</title></rect>
+<text x="848.0" y="265" font-size="11" text-anchor="middle" fill="#0B1F3A">22</text>
+<text x="240" y="291" font-size="13" text-anchor="end" fill="#0B1F3A">Norwegian fjords</text>
+<rect x="251" y="275" width="50" height="24" rx="3" fill="#F5F1E9"><title>Norwegian fjords · Jan: 0</title></rect>
+<rect x="303" y="275" width="50" height="24" rx="3" fill="#dde7ec"><title>Norwegian fjords · Feb: 1</title></rect>
+<text x="328.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">1</text>
+<rect x="355" y="275" width="50" height="24" rx="3" fill="#d6e1e6"><title>Norwegian fjords · Mar: 3</title></rect>
+<text x="380.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">3</text>
+<rect x="407" y="275" width="50" height="24" rx="3" fill="#c3cfd7"><title>Norwegian fjords · Apr: 14</title></rect>
+<text x="432.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">14</text>
+<rect x="459" y="275" width="50" height="24" rx="3" fill="#9facb8"><title>Norwegian fjords · May: 59</title></rect>
+<text x="484.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">59</text>
+<rect x="511" y="275" width="50" height="24" rx="3" fill="#9facb8"><title>Norwegian fjords · Jun: 59</title></rect>
+<text x="536.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">59</text>
+<rect x="563" y="275" width="50" height="24" rx="3" fill="#98a5b2"><title>Norwegian fjords · Jul: 71</title></rect>
+<text x="588.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">71</text>
+<rect x="615" y="275" width="50" height="24" rx="3" fill="#a1aeba"><title>Norwegian fjords · Aug: 55</title></rect>
+<text x="640.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">55</text>
+<rect x="667" y="275" width="50" height="24" rx="3" fill="#b5c1ca"><title>Norwegian fjords · Sep: 28</title></rect>
+<text x="692.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">28</text>
+<rect x="719" y="275" width="50" height="24" rx="3" fill="#bec9d2"><title>Norwegian fjords · Oct: 19</title></rect>
+<text x="744.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">19</text>
+<rect x="771" y="275" width="50" height="24" rx="3" fill="#dde7ec"><title>Norwegian fjords · Nov: 1</title></rect>
+<text x="796.0" y="291" font-size="11" text-anchor="middle" fill="#0B1F3A">1</text>
+<rect x="823" y="275" width="50" height="24" rx="3" fill="#F5F1E9"><title>Norwegian fjords · Dec: 0</title></rect>
+<text x="240" y="317" font-size="13" text-anchor="end" fill="#0B1F3A">Transatlantic crossings</text>
+<rect x="251" y="301" width="50" height="24" rx="3" fill="#cdd9df"><title>Transatlantic crossings · Jan: 7</title></rect>
+<text x="276.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">7</text>
+<rect x="303" y="301" width="50" height="24" rx="3" fill="#cad5dc"><title>Transatlantic crossings · Feb: 9</title></rect>
+<text x="328.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">9</text>
+<rect x="355" y="301" width="50" height="24" rx="3" fill="#a8b5bf"><title>Transatlantic crossings · Mar: 45</title></rect>
+<text x="380.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">45</text>
+<rect x="407" y="301" width="50" height="24" rx="3" fill="#9aa7b3"><title>Transatlantic crossings · Apr: 68</title></rect>
+<text x="432.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">68</text>
+<rect x="459" y="301" width="50" height="24" rx="3" fill="#ccd7de"><title>Transatlantic crossings · May: 8</title></rect>
+<text x="484.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">8</text>
+<rect x="511" y="301" width="50" height="24" rx="3" fill="#cfdae1"><title>Transatlantic crossings · Jun: 6</title></rect>
+<text x="536.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">6</text>
+<rect x="563" y="301" width="50" height="24" rx="3" fill="#cdd9df"><title>Transatlantic crossings · Jul: 7</title></rect>
+<text x="588.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">7</text>
+<rect x="615" y="301" width="50" height="24" rx="3" fill="#c2ced6"><title>Transatlantic crossings · Aug: 15</title></rect>
+<text x="640.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">15</text>
+<rect x="667" y="301" width="50" height="24" rx="3" fill="#c9d4db"><title>Transatlantic crossings · Sep: 10</title></rect>
+<text x="692.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">10</text>
+<rect x="719" y="301" width="50" height="24" rx="3" fill="#aab7c1"><title>Transatlantic crossings · Oct: 42</title></rect>
+<text x="744.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">42</text>
+<rect x="771" y="301" width="50" height="24" rx="3" fill="#9caab6"><title>Transatlantic crossings · Nov: 63</title></rect>
+<text x="796.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">63</text>
+<rect x="823" y="301" width="50" height="24" rx="3" fill="#c0ccd4"><title>Transatlantic crossings · Dec: 17</title></rect>
+<text x="848.0" y="317" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<text x="240" y="343" font-size="13" text-anchor="end" fill="#0B1F3A">Japan, Korea and Taiwan</text>
+<rect x="251" y="327" width="50" height="24" rx="3" fill="#c7d3da"><title>Japan, Korea and Taiwan · Jan: 11</title></rect>
+<text x="276.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">11</text>
+<rect x="303" y="327" width="50" height="24" rx="3" fill="#b2bec7"><title>Japan, Korea and Taiwan · Feb: 32</title></rect>
+<text x="328.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">32</text>
+<rect x="355" y="327" width="50" height="24" rx="3" fill="#aebbc5"><title>Japan, Korea and Taiwan · Mar: 36</title></rect>
+<text x="380.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">36</text>
+<rect x="407" y="327" width="50" height="24" rx="3" fill="#bac6ce"><title>Japan, Korea and Taiwan · Apr: 23</title></rect>
+<text x="432.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">23</text>
+<rect x="459" y="327" width="50" height="24" rx="3" fill="#bdc8d1"><title>Japan, Korea and Taiwan · May: 20</title></rect>
+<text x="484.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="511" y="327" width="50" height="24" rx="3" fill="#bdc8d1"><title>Japan, Korea and Taiwan · Jun: 20</title></rect>
+<text x="536.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="563" y="327" width="50" height="24" rx="3" fill="#bdc8d1"><title>Japan, Korea and Taiwan · Jul: 20</title></rect>
+<text x="588.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="615" y="327" width="50" height="24" rx="3" fill="#b2bec7"><title>Japan, Korea and Taiwan · Aug: 32</title></rect>
+<text x="640.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">32</text>
+<rect x="667" y="327" width="50" height="24" rx="3" fill="#b3c0c9"><title>Japan, Korea and Taiwan · Sep: 30</title></rect>
+<text x="692.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">30</text>
+<rect x="719" y="327" width="50" height="24" rx="3" fill="#b2bec7"><title>Japan, Korea and Taiwan · Oct: 32</title></rect>
+<text x="744.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">32</text>
+<rect x="771" y="327" width="50" height="24" rx="3" fill="#d1dce2"><title>Japan, Korea and Taiwan · Nov: 5</title></rect>
+<text x="796.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<rect x="823" y="327" width="50" height="24" rx="3" fill="#d6e1e6"><title>Japan, Korea and Taiwan · Dec: 3</title></rect>
+<text x="848.0" y="343" font-size="11" text-anchor="middle" fill="#0B1F3A">3</text>
+<text x="240" y="369" font-size="13" text-anchor="end" fill="#0B1F3A">Australia and the South Pacific</text>
+<rect x="251" y="353" width="50" height="24" rx="3" fill="#aebac4"><title>Australia and the South Pacific · Jan: 37</title></rect>
+<text x="276.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">37</text>
+<rect x="303" y="353" width="50" height="24" rx="3" fill="#b8c4cd"><title>Australia and the South Pacific · Feb: 25</title></rect>
+<text x="328.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">25</text>
+<rect x="355" y="353" width="50" height="24" rx="3" fill="#aebbc5"><title>Australia and the South Pacific · Mar: 36</title></rect>
+<text x="380.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">36</text>
+<rect x="407" y="353" width="50" height="24" rx="3" fill="#b9c5cd"><title>Australia and the South Pacific · Apr: 24</title></rect>
+<text x="432.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">24</text>
+<rect x="459" y="353" width="50" height="24" rx="3" fill="#c7d3da"><title>Australia and the South Pacific · May: 11</title></rect>
+<text x="484.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">11</text>
+<rect x="511" y="353" width="50" height="24" rx="3" fill="#c9d4db"><title>Australia and the South Pacific · Jun: 10</title></rect>
+<text x="536.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">10</text>
+<rect x="563" y="353" width="50" height="24" rx="3" fill="#ccd7de"><title>Australia and the South Pacific · Jul: 8</title></rect>
+<text x="588.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">8</text>
+<rect x="615" y="353" width="50" height="24" rx="3" fill="#ccd7de"><title>Australia and the South Pacific · Aug: 8</title></rect>
+<text x="640.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">8</text>
+<rect x="667" y="353" width="50" height="24" rx="3" fill="#c7d3da"><title>Australia and the South Pacific · Sep: 11</title></rect>
+<text x="692.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">11</text>
+<rect x="719" y="353" width="50" height="24" rx="3" fill="#b1bdc7"><title>Australia and the South Pacific · Oct: 33</title></rect>
+<text x="744.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">33</text>
+<rect x="771" y="353" width="50" height="24" rx="3" fill="#b7c3cc"><title>Australia and the South Pacific · Nov: 26</title></rect>
+<text x="796.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">26</text>
+<rect x="823" y="353" width="50" height="24" rx="3" fill="#b2bfc8"><title>Australia and the South Pacific · Dec: 31</title></rect>
+<text x="848.0" y="369" font-size="11" text-anchor="middle" fill="#0B1F3A">31</text>
+<text x="240" y="395" font-size="13" text-anchor="end" fill="#0B1F3A">Canada and New England</text>
+<rect x="251" y="379" width="50" height="24" rx="3" fill="#F5F1E9"><title>Canada and New England · Jan: 0</title></rect>
+<rect x="303" y="379" width="50" height="24" rx="3" fill="#F5F1E9"><title>Canada and New England · Feb: 0</title></rect>
+<rect x="355" y="379" width="50" height="24" rx="3" fill="#d9e3e9"><title>Canada and New England · Mar: 2</title></rect>
+<text x="380.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">2</text>
+<rect x="407" y="379" width="50" height="24" rx="3" fill="#cdd9df"><title>Canada and New England · Apr: 7</title></rect>
+<text x="432.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">7</text>
+<rect x="459" y="379" width="50" height="24" rx="3" fill="#bdc8d1"><title>Canada and New England · May: 20</title></rect>
+<text x="484.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<rect x="511" y="379" width="50" height="24" rx="3" fill="#bac6ce"><title>Canada and New England · Jun: 23</title></rect>
+<text x="536.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">23</text>
+<rect x="563" y="379" width="50" height="24" rx="3" fill="#b9c5cd"><title>Canada and New England · Jul: 24</title></rect>
+<text x="588.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">24</text>
+<rect x="615" y="379" width="50" height="24" rx="3" fill="#bbc7cf"><title>Canada and New England · Aug: 22</title></rect>
+<text x="640.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">22</text>
+<rect x="667" y="379" width="50" height="24" rx="3" fill="#a5b2bd"><title>Canada and New England · Sep: 49</title></rect>
+<text x="692.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">49</text>
+<rect x="719" y="379" width="50" height="24" rx="3" fill="#aebbc5"><title>Canada and New England · Oct: 36</title></rect>
+<text x="744.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">36</text>
+<rect x="771" y="379" width="50" height="24" rx="3" fill="#dde7ec"><title>Canada and New England · Nov: 1</title></rect>
+<text x="796.0" y="395" font-size="11" text-anchor="middle" fill="#0B1F3A">1</text>
+<rect x="823" y="379" width="50" height="24" rx="3" fill="#F5F1E9"><title>Canada and New England · Dec: 0</title></rect>
+<text x="240" y="421" font-size="13" text-anchor="end" fill="#0B1F3A">Canary Islands and Madeira</text>
+<rect x="251" y="405" width="50" height="24" rx="3" fill="#b2bec7"><title>Canary Islands and Madeira · Jan: 32</title></rect>
+<text x="276.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">32</text>
+<rect x="303" y="405" width="50" height="24" rx="3" fill="#b8c4cd"><title>Canary Islands and Madeira · Feb: 25</title></rect>
+<text x="328.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">25</text>
+<rect x="355" y="405" width="50" height="24" rx="3" fill="#b8c4cd"><title>Canary Islands and Madeira · Mar: 25</title></rect>
+<text x="380.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">25</text>
+<rect x="407" y="405" width="50" height="24" rx="3" fill="#bfcad3"><title>Canary Islands and Madeira · Apr: 18</title></rect>
+<text x="432.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">18</text>
+<rect x="459" y="405" width="50" height="24" rx="3" fill="#d1dce2"><title>Canary Islands and Madeira · May: 5</title></rect>
+<text x="484.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<rect x="511" y="405" width="50" height="24" rx="3" fill="#F5F1E9"><title>Canary Islands and Madeira · Jun: 0</title></rect>
+<rect x="563" y="405" width="50" height="24" rx="3" fill="#F5F1E9"><title>Canary Islands and Madeira · Jul: 0</title></rect>
+<rect x="615" y="405" width="50" height="24" rx="3" fill="#dde7ec"><title>Canary Islands and Madeira · Aug: 1</title></rect>
+<text x="640.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">1</text>
+<rect x="667" y="405" width="50" height="24" rx="3" fill="#d1dce2"><title>Canary Islands and Madeira · Sep: 5</title></rect>
+<text x="692.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<rect x="719" y="405" width="50" height="24" rx="3" fill="#c3cfd7"><title>Canary Islands and Madeira · Oct: 14</title></rect>
+<text x="744.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">14</text>
+<rect x="771" y="405" width="50" height="24" rx="3" fill="#bec9d2"><title>Canary Islands and Madeira · Nov: 19</title></rect>
+<text x="796.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">19</text>
+<rect x="823" y="405" width="50" height="24" rx="3" fill="#b2bec7"><title>Canary Islands and Madeira · Dec: 32</title></rect>
+<text x="848.0" y="421" font-size="11" text-anchor="middle" fill="#0B1F3A">32</text>
+<text x="240" y="447" font-size="13" text-anchor="end" fill="#0B1F3A">Southeast Asia</text>
+<rect x="251" y="431" width="50" height="24" rx="3" fill="#c0ccd4"><title>Southeast Asia · Jan: 17</title></rect>
+<text x="276.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<rect x="303" y="431" width="50" height="24" rx="3" fill="#b9c5cd"><title>Southeast Asia · Feb: 24</title></rect>
+<text x="328.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">24</text>
+<rect x="355" y="431" width="50" height="24" rx="3" fill="#c0ccd4"><title>Southeast Asia · Mar: 17</title></rect>
+<text x="380.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<rect x="407" y="431" width="50" height="24" rx="3" fill="#d3dee4"><title>Southeast Asia · Apr: 4</title></rect>
+<text x="432.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">4</text>
+<rect x="459" y="431" width="50" height="24" rx="3" fill="#cdd9df"><title>Southeast Asia · May: 7</title></rect>
+<text x="484.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">7</text>
+<rect x="511" y="431" width="50" height="24" rx="3" fill="#ccd7de"><title>Southeast Asia · Jun: 8</title></rect>
+<text x="536.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">8</text>
+<rect x="563" y="431" width="50" height="24" rx="3" fill="#c9d4db"><title>Southeast Asia · Jul: 10</title></rect>
+<text x="588.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">10</text>
+<rect x="615" y="431" width="50" height="24" rx="3" fill="#ccd7de"><title>Southeast Asia · Aug: 8</title></rect>
+<text x="640.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">8</text>
+<rect x="667" y="431" width="50" height="24" rx="3" fill="#c7d3da"><title>Southeast Asia · Sep: 11</title></rect>
+<text x="692.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">11</text>
+<rect x="719" y="431" width="50" height="24" rx="3" fill="#c7d3da"><title>Southeast Asia · Oct: 11</title></rect>
+<text x="744.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">11</text>
+<rect x="771" y="431" width="50" height="24" rx="3" fill="#c0ccd4"><title>Southeast Asia · Nov: 17</title></rect>
+<text x="796.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<rect x="823" y="431" width="50" height="24" rx="3" fill="#bdc8d1"><title>Southeast Asia · Dec: 20</title></rect>
+<text x="848.0" y="447" font-size="11" text-anchor="middle" fill="#0B1F3A">20</text>
+<text x="240" y="473" font-size="13" text-anchor="end" fill="#0B1F3A">Hawaii</text>
+<rect x="251" y="457" width="50" height="24" rx="3" fill="#c1cdd5"><title>Hawaii · Jan: 16</title></rect>
+<text x="276.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">16</text>
+<rect x="303" y="457" width="50" height="24" rx="3" fill="#ccd7de"><title>Hawaii · Feb: 8</title></rect>
+<text x="328.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">8</text>
+<rect x="355" y="457" width="50" height="24" rx="3" fill="#c9d4db"><title>Hawaii · Mar: 10</title></rect>
+<text x="380.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">10</text>
+<rect x="407" y="457" width="50" height="24" rx="3" fill="#c2ced6"><title>Hawaii · Apr: 15</title></rect>
+<text x="432.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">15</text>
+<rect x="459" y="457" width="50" height="24" rx="3" fill="#cdd9df"><title>Hawaii · May: 7</title></rect>
+<text x="484.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">7</text>
+<rect x="511" y="457" width="50" height="24" rx="3" fill="#cfdae1"><title>Hawaii · Jun: 6</title></rect>
+<text x="536.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">6</text>
+<rect x="563" y="457" width="50" height="24" rx="3" fill="#d1dce2"><title>Hawaii · Jul: 5</title></rect>
+<text x="588.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<rect x="615" y="457" width="50" height="24" rx="3" fill="#d1dce2"><title>Hawaii · Aug: 5</title></rect>
+<text x="640.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<rect x="667" y="457" width="50" height="24" rx="3" fill="#bfcad3"><title>Hawaii · Sep: 18</title></rect>
+<text x="692.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">18</text>
+<rect x="719" y="457" width="50" height="24" rx="3" fill="#c5d0d8"><title>Hawaii · Oct: 13</title></rect>
+<text x="744.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">13</text>
+<rect x="771" y="457" width="50" height="24" rx="3" fill="#ccd7de"><title>Hawaii · Nov: 8</title></rect>
+<text x="796.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">8</text>
+<rect x="823" y="457" width="50" height="24" rx="3" fill="#d1dce2"><title>Hawaii · Dec: 5</title></rect>
+<text x="848.0" y="473" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<text x="240" y="499" font-size="13" text-anchor="end" fill="#0B1F3A">Baltic Sea</text>
+<rect x="251" y="483" width="50" height="24" rx="3" fill="#F5F1E9"><title>Baltic Sea · Jan: 0</title></rect>
+<rect x="303" y="483" width="50" height="24" rx="3" fill="#F5F1E9"><title>Baltic Sea · Feb: 0</title></rect>
+<rect x="355" y="483" width="50" height="24" rx="3" fill="#F5F1E9"><title>Baltic Sea · Mar: 0</title></rect>
+<rect x="407" y="483" width="50" height="24" rx="3" fill="#F5F1E9"><title>Baltic Sea · Apr: 0</title></rect>
+<rect x="459" y="483" width="50" height="24" rx="3" fill="#bec9d2"><title>Baltic Sea · May: 19</title></rect>
+<text x="484.0" y="499" font-size="11" text-anchor="middle" fill="#0B1F3A">19</text>
+<rect x="511" y="483" width="50" height="24" rx="3" fill="#c1cdd5"><title>Baltic Sea · Jun: 16</title></rect>
+<text x="536.0" y="499" font-size="11" text-anchor="middle" fill="#0B1F3A">16</text>
+<rect x="563" y="483" width="50" height="24" rx="3" fill="#c0ccd4"><title>Baltic Sea · Jul: 17</title></rect>
+<text x="588.0" y="499" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<rect x="615" y="483" width="50" height="24" rx="3" fill="#bbc7cf"><title>Baltic Sea · Aug: 22</title></rect>
+<text x="640.0" y="499" font-size="11" text-anchor="middle" fill="#0B1F3A">22</text>
+<rect x="667" y="483" width="50" height="24" rx="3" fill="#c2ced6"><title>Baltic Sea · Sep: 15</title></rect>
+<text x="692.0" y="499" font-size="11" text-anchor="middle" fill="#0B1F3A">15</text>
+<rect x="719" y="483" width="50" height="24" rx="3" fill="#d1dce2"><title>Baltic Sea · Oct: 5</title></rect>
+<text x="744.0" y="499" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<rect x="771" y="483" width="50" height="24" rx="3" fill="#F5F1E9"><title>Baltic Sea · Nov: 0</title></rect>
+<rect x="823" y="483" width="50" height="24" rx="3" fill="#F5F1E9"><title>Baltic Sea · Dec: 0</title></rect>
+<text x="240" y="525" font-size="13" text-anchor="end" fill="#0B1F3A">Iceland and Greenland</text>
+<rect x="251" y="509" width="50" height="24" rx="3" fill="#F5F1E9"><title>Iceland and Greenland · Jan: 0</title></rect>
+<rect x="303" y="509" width="50" height="24" rx="3" fill="#F5F1E9"><title>Iceland and Greenland · Feb: 0</title></rect>
+<rect x="355" y="509" width="50" height="24" rx="3" fill="#F5F1E9"><title>Iceland and Greenland · Mar: 0</title></rect>
+<rect x="407" y="509" width="50" height="24" rx="3" fill="#F5F1E9"><title>Iceland and Greenland · Apr: 0</title></rect>
+<rect x="459" y="509" width="50" height="24" rx="3" fill="#c9d4db"><title>Iceland and Greenland · May: 10</title></rect>
+<text x="484.0" y="525" font-size="11" text-anchor="middle" fill="#0B1F3A">10</text>
+<rect x="511" y="509" width="50" height="24" rx="3" fill="#c0ccd4"><title>Iceland and Greenland · Jun: 17</title></rect>
+<text x="536.0" y="525" font-size="11" text-anchor="middle" fill="#0B1F3A">17</text>
+<rect x="563" y="509" width="50" height="24" rx="3" fill="#b1bdc7"><title>Iceland and Greenland · Jul: 33</title></rect>
+<text x="588.0" y="525" font-size="11" text-anchor="middle" fill="#0B1F3A">33</text>
+<rect x="615" y="509" width="50" height="24" rx="3" fill="#bbc7cf"><title>Iceland and Greenland · Aug: 22</title></rect>
+<text x="640.0" y="525" font-size="11" text-anchor="middle" fill="#0B1F3A">22</text>
+<rect x="667" y="509" width="50" height="24" rx="3" fill="#d6e1e6"><title>Iceland and Greenland · Sep: 3</title></rect>
+<text x="692.0" y="525" font-size="11" text-anchor="middle" fill="#0B1F3A">3</text>
+<rect x="719" y="509" width="50" height="24" rx="3" fill="#F5F1E9"><title>Iceland and Greenland · Oct: 0</title></rect>
+<rect x="771" y="509" width="50" height="24" rx="3" fill="#F5F1E9"><title>Iceland and Greenland · Nov: 0</title></rect>
+<rect x="823" y="509" width="50" height="24" rx="3" fill="#F5F1E9"><title>Iceland and Greenland · Dec: 0</title></rect>
+<text x="240" y="551" font-size="13" text-anchor="end" fill="#0B1F3A">Southern Africa</text>
+<rect x="251" y="535" width="50" height="24" rx="3" fill="#d1dce2"><title>Southern Africa · Jan: 5</title></rect>
+<text x="276.0" y="551" font-size="11" text-anchor="middle" fill="#0B1F3A">5</text>
+<rect x="303" y="535" width="50" height="24" rx="3" fill="#d6e1e6"><title>Southern Africa · Feb: 3</title></rect>
+<text x="328.0" y="551" font-size="11" text-anchor="middle" fill="#0B1F3A">3</text>
+<rect x="355" y="535" width="50" height="24" rx="3" fill="#d6e1e6"><title>Southern Africa · Mar: 3</title></rect>
+<text x="380.0" y="551" font-size="11" text-anchor="middle" fill="#0B1F3A">3</text>
+<rect x="407" y="535" width="50" height="24" rx="3" fill="#F5F1E9"><title>Southern Africa · Apr: 0</title></rect>
+<rect x="459" y="535" width="50" height="24" rx="3" fill="#F5F1E9"><title>Southern Africa · May: 0</title></rect>
+<rect x="511" y="535" width="50" height="24" rx="3" fill="#F5F1E9"><title>Southern Africa · Jun: 0</title></rect>
+<rect x="563" y="535" width="50" height="24" rx="3" fill="#F5F1E9"><title>Southern Africa · Jul: 0</title></rect>
+<rect x="615" y="535" width="50" height="24" rx="3" fill="#F5F1E9"><title>Southern Africa · Aug: 0</title></rect>
+<rect x="667" y="535" width="50" height="24" rx="3" fill="#F5F1E9"><title>Southern Africa · Sep: 0</title></rect>
+<rect x="719" y="535" width="50" height="24" rx="3" fill="#F5F1E9"><title>Southern Africa · Oct: 0</title></rect>
+<rect x="771" y="535" width="50" height="24" rx="3" fill="#d9e3e9"><title>Southern Africa · Nov: 2</title></rect>
+<text x="796.0" y="551" font-size="11" text-anchor="middle" fill="#0B1F3A">2</text>
+<rect x="823" y="535" width="50" height="24" rx="3" fill="#cfdae1"><title>Southern Africa · Dec: 6</title></rect>
+<text x="848.0" y="551" font-size="11" text-anchor="middle" fill="#0B1F3A">6</text>
+<text x="20" y="602" font-size="12" fill="#54606c">Data: github.com/alexgollandes/cruise-departures · CC BY 4.0 · Source: Reislite (reislite.com)</text>
+</svg>

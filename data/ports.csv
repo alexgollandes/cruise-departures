@@ -1,0 +1,61 @@
+port_id,port_name,country_code,country,latitude,longitude,departures_per_year
+amsterdam,Amsterdam,NL,Netherlands,52.377,4.902,43
+anchorage,"Anchorage (Whittier, Seward)",US,United States,61.22,-149.9,222
+athens,"Athens (Piraeus, Lavrion)",GR,Greece,37.942,23.646,477
+baltimore,Baltimore,US,United States,39.266,-76.58,22
+barbados,Barbados,BB,BB,13.105,-59.632,66
+barcelona,Barcelona,ES,Spain,41.376,2.177,702
+bari,Bari,IT,Italy,41.126,16.868,84
+boston,Boston,US,United States,42.338,-71.031,56
+brisbane,Brisbane,AU,Australia,-27.468,153.025,106
+buenos-aires,Buenos Aires,AR,Argentina,-34.59,-58.371,86
+copenhagen,Copenhagen,DK,Denmark,55.693,12.6,139
+dover,Dover,GB,United Kingdom,51.121,1.313,45
+durban,Durban,ZA,South Africa,-29.869,31.04,19
+fort-lauderdale,Fort Lauderdale,US,United States,26.092,-80.122,783
+galveston,Galveston (Houston),US,United States,29.31,-94.793,427
+galapagos,Galápagos (Baltra),EC,Ecuador,-0.437,-90.283,129
+genoa,Genoa,IT,Italy,44.407,8.934,268
+gran-canaria,Gran Canaria,ES,Spain,28.141,-15.431,43
+french-antilles,Guadeloupe and Martinique,FR,France,16.237,-61.535,121
+hamburg,Hamburg,DE,Germany,53.544,9.966,89
+hong-kong,Hong Kong,HK,Hong Kong,22.302,114.168,19
+honolulu,Honolulu,US,United States,21.307,-157.866,66
+istanbul,Istanbul,TR,Turkey,41.025,28.978,111
+kiel,Kiel,DE,Germany,54.323,10.139,53
+kusadasi,Kuşadası,TR,Turkey,37.858,27.26,93
+la-romana,La Romana (Dominican Republic),DO,Dominican Republic,18.416,-68.955,91
+le-havre,Le Havre,FR,France,49.494,0.108,35
+lisbon,Lisbon,PT,Portugal,38.708,-9.137,68
+los-angeles,Los Angeles (Long Beach),US,United States,33.747,-118.278,383
+marseille,Marseille,FR,France,43.296,5.37,414
+miami,Miami,US,United States,25.778,-80.18,1335
+montevideo,Montevideo,UY,Uruguay,-34.906,-56.21,22
+malaga,Málaga,ES,Spain,36.72,-4.419,25
+naples,Naples,IT,Italy,40.839,14.252,143
+new-orleans,New Orleans,US,United States,29.942,-90.063,169
+new-york,New York,US,United States,40.766,-73.999,215
+palermo,Palermo,IT,Italy,38.116,13.361,163
+port-canaveral,Port Canaveral (Orlando),US,United States,28.41,-80.63,1186
+ravenna,Ravenna,IT,Italy,44.494,12.28,39
+reykjavik,Reykjavik,IS,Iceland,64.146,-21.942,43
+rio,Rio de Janeiro,BR,Brazil,-22.894,-43.181,59
+civitavecchia,Rome (Civitavecchia),IT,Italy,42.093,11.796,589
+rotterdam,Rotterdam,NL,Netherlands,51.906,4.488,93
+san-diego,San Diego,US,United States,32.716,-117.174,139
+san-juan,San Juan (Puerto Rico),PR,Puerto Rico,18.465,-66.113,193
+santos,Santos (São Paulo),BR,Brazil,-23.96,-46.333,122
+savona,Savona,IT,Italy,44.309,8.481,152
+seattle,Seattle,US,United States,47.625,-122.38,310
+shanghai,Shanghai,CN,China,31.246,121.494,88
+singapore,Singapore,SG,Singapore,1.265,103.821,150
+southampton,Southampton,GB,United Kingdom,50.897,-1.404,345
+sydney,Sydney,AU,Australia,-33.858,151.21,188
+tampa,Tampa,US,United States,27.943,-82.446,274
+tenerife,Tenerife,ES,Spain,28.467,-16.251,60
+tokyo,Tokyo (Yokohama),JP,Japan,35.452,139.65,158
+trieste,Trieste,IT,Italy,45.65,13.768,79
+valencia,Valencia,ES,Spain,39.469,-0.376,55
+vancouver,Vancouver,CA,Canada,49.288,-123.111,559
+venice,Venice,IT,Italy,45.438,12.327,182
+warnemunde,Warnemünde (Rostock),DE,Germany,54.176,12.086,35

@@ -1,0 +1,586 @@
+port_id,port_name,country_code,month,month_name,departures,nights_2_5,nights_6_9,nights_10_14,nights_15_plus,round_trips,regions,main_region
+amsterdam,Amsterdam,NL,5,May,11,0,5,6,0,9,norway:6;iceland:3;north-eu:2,norway
+amsterdam,Amsterdam,NL,6,June,7,0,1,4,2,7,norway:4;north-eu:3,norway
+amsterdam,Amsterdam,NL,7,July,11,0,4,6,1,11,norway:7;iceland:2;north-eu:2,norway
+amsterdam,Amsterdam,NL,8,August,6,0,2,2,2,4,north-eu:3;transat:2;norway:1,north-eu
+amsterdam,Amsterdam,NL,9,September,7,0,2,3,2,1,baltic:3;norway:2;north-eu:2,baltic
+amsterdam,Amsterdam,NL,11,November,1,0,1,0,0,0,north-eu:1,north-eu
+anchorage,"Anchorage (Whittier, Seward)",US,5,May,33,0,33,0,0,0,alaska:33,alaska
+anchorage,"Anchorage (Whittier, Seward)",US,6,June,52,0,52,0,0,0,alaska:52,alaska
+anchorage,"Anchorage (Whittier, Seward)",US,7,July,62,0,62,0,0,0,alaska:62,alaska
+anchorage,"Anchorage (Whittier, Seward)",US,8,August,56,0,56,0,0,0,alaska:56,alaska
+anchorage,"Anchorage (Whittier, Seward)",US,9,September,19,0,19,0,0,0,alaska:19,alaska
+athens,"Athens (Piraeus, Lavrion)",GR,1,January,4,1,3,0,0,3,med-east:4,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,2,February,4,0,4,0,0,4,med-east:4,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,3,March,24,9,8,6,1,21,med-east:24,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,4,April,38,8,16,12,2,33,med-east:38,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,5,May,55,9,33,9,4,41,med-east:55,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,6,June,63,8,41,8,6,46,med-east:63,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,7,July,63,9,40,9,5,52,med-east:63,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,8,August,72,9,45,12,6,51,med-east:72,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,9,September,54,8,32,9,5,37,med-east:50;med-west:4,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,10,October,67,9,38,12,8,38,med-east:63;transat:2;med-west:2,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,11,November,28,8,13,3,4,15,med-east:26;transat:1;canaries:1,med-east
+athens,"Athens (Piraeus, Lavrion)",GR,12,December,5,0,4,0,1,4,med-east:5,med-east
+baltimore,Baltimore,US,5,May,1,1,0,0,0,1,canada:1,canada
+baltimore,Baltimore,US,6,June,4,2,2,0,0,4,canada:4,canada
+baltimore,Baltimore,US,7,July,5,2,3,0,0,5,canada:5,canada
+baltimore,Baltimore,US,8,August,4,2,2,0,0,4,canada:4,canada
+baltimore,Baltimore,US,9,September,4,2,2,0,0,4,canada:4,canada
+baltimore,Baltimore,US,10,October,4,2,2,0,0,3,canada:3;caribbean:1,canada
+barbados,Barbados,BB,1,January,10,0,4,5,1,6,caribbean:8;south-am:2,caribbean
+barbados,Barbados,BB,2,February,11,0,5,6,0,9,caribbean:11,caribbean
+barbados,Barbados,BB,3,March,10,0,4,4,2,4,caribbean:8;transat:2,caribbean
+barbados,Barbados,BB,4,April,2,0,0,2,0,2,caribbean:2,caribbean
+barbados,Barbados,BB,5,May,2,0,0,2,0,2,caribbean:2,caribbean
+barbados,Barbados,BB,6,June,2,0,0,2,0,2,caribbean:2,caribbean
+barbados,Barbados,BB,7,July,2,0,0,2,0,2,caribbean:2,caribbean
+barbados,Barbados,BB,8,August,2,0,0,2,0,2,caribbean:2,caribbean
+barbados,Barbados,BB,9,September,3,0,0,3,0,3,caribbean:3,caribbean
+barbados,Barbados,BB,10,October,4,0,0,2,2,2,caribbean:2;south-am:2,caribbean
+barbados,Barbados,BB,11,November,5,0,2,3,0,3,caribbean:5,caribbean
+barbados,Barbados,BB,12,December,13,1,4,7,1,8,caribbean:13,caribbean
+barcelona,Barcelona,ES,1,January,28,1,18,7,2,23,med-west:26;canaries:1,med-west
+barcelona,Barcelona,ES,2,February,22,1,17,4,0,19,med-west:19;canaries:2,med-west
+barcelona,Barcelona,ES,3,March,38,4,24,9,1,29,med-west:33;med-east:4;canaries:1,med-west
+barcelona,Barcelona,ES,4,April,55,13,29,12,1,40,med-west:46;med-east:6;canaries:3,med-west
+barcelona,Barcelona,ES,5,May,81,5,58,13,5,55,med-west:63;med-east:15;canaries:2;north-eu:1,med-west
+barcelona,Barcelona,ES,6,June,70,1,51,12,6,45,med-west:52;med-east:18,med-west
+barcelona,Barcelona,ES,7,July,69,0,57,7,5,47,med-west:58;med-east:10;north-eu:1,med-west
+barcelona,Barcelona,ES,8,August,68,0,56,9,3,45,med-west:58;med-east:9;transat:1,med-west
+barcelona,Barcelona,ES,9,September,78,1,54,18,5,50,med-west:61;med-east:15;canaries:2,med-west
+barcelona,Barcelona,ES,10,October,83,5,48,24,6,57,med-west:60;med-east:12;transat:9;canaries:2,med-west
+barcelona,Barcelona,ES,11,November,76,8,30,16,22,35,med-west:43;transat:25;canaries:3;med-east:1;north-eu:1,med-west
+barcelona,Barcelona,ES,12,December,34,2,21,8,3,23,med-west:25;canaries:5;transat:2;north-eu:1;med-east:1,med-west
+bari,Bari,IT,1,January,7,2,5,0,0,5,med-east:7,med-east
+bari,Bari,IT,2,February,4,0,4,0,0,4,med-east:4,med-east
+bari,Bari,IT,3,March,8,3,4,1,0,4,med-east:8,med-east
+bari,Bari,IT,4,April,6,0,6,0,0,6,med-east:6,med-east
+bari,Bari,IT,5,May,8,0,8,0,0,8,med-east:8,med-east
+bari,Bari,IT,6,June,7,0,7,0,0,7,med-east:7,med-east
+bari,Bari,IT,7,July,9,0,9,0,0,9,med-east:9,med-east
+bari,Bari,IT,8,August,7,0,7,0,0,7,med-east:7,med-east
+bari,Bari,IT,9,September,8,0,8,0,0,8,med-east:8,med-east
+bari,Bari,IT,10,October,9,1,8,0,0,8,med-east:9,med-east
+bari,Bari,IT,11,November,7,1,6,0,0,6,med-east:7,med-east
+bari,Bari,IT,12,December,4,0,4,0,0,4,med-east:4,med-east
+boston,Boston,US,4,April,2,0,2,0,0,2,canada:2,canada
+boston,Boston,US,5,May,5,0,5,0,0,5,canada:5,canada
+boston,Boston,US,6,June,6,0,5,1,0,5,canada:6,canada
+boston,Boston,US,7,July,7,0,5,1,1,6,canada:6;iceland:1,canada
+boston,Boston,US,8,August,6,0,5,1,0,5,canada:6,canada
+boston,Boston,US,9,September,17,0,9,8,0,11,canada:17,canada
+boston,Boston,US,10,October,11,0,7,4,0,6,canada:9;caribbean:2,canada
+boston,Boston,US,11,November,2,0,1,1,0,1,canada:1;caribbean:1,canada
+brisbane,Brisbane,AU,1,January,17,4,11,2,0,17,australia:17,australia
+brisbane,Brisbane,AU,2,February,13,5,6,2,0,13,australia:13,australia
+brisbane,Brisbane,AU,3,March,18,7,10,1,0,16,australia:18,australia
+brisbane,Brisbane,AU,4,April,10,3,2,1,4,5,australia:7;hawaii:3,australia
+brisbane,Brisbane,AU,5,May,4,1,2,1,0,4,australia:4,australia
+brisbane,Brisbane,AU,6,June,5,1,1,2,1,5,australia:4;alaska:1,australia
+brisbane,Brisbane,AU,7,July,4,1,2,1,0,4,australia:4,australia
+brisbane,Brisbane,AU,8,August,4,2,1,1,0,4,australia:4,australia
+brisbane,Brisbane,AU,9,September,5,2,3,0,0,4,australia:5,australia
+brisbane,Brisbane,AU,10,October,7,3,4,0,0,6,australia:7,australia
+brisbane,Brisbane,AU,11,November,7,2,5,0,0,7,australia:7,australia
+brisbane,Brisbane,AU,12,December,12,3,8,1,0,11,australia:12,australia
+buenos-aires,Buenos Aires,AR,1,January,21,1,15,3,2,20,south-am:21,south-am
+buenos-aires,Buenos Aires,AR,2,February,25,0,14,5,6,17,south-am:23;transat:2,south-am
+buenos-aires,Buenos Aires,AR,3,March,20,3,7,1,9,9,south-am:15;transat:5,south-am
+buenos-aires,Buenos Aires,AR,4,April,5,2,0,0,3,1,transat:3;south-am:2,transat
+buenos-aires,Buenos Aires,AR,12,December,15,1,11,2,1,13,south-am:15,south-am
+copenhagen,Copenhagen,DK,4,April,1,0,1,0,0,1,norway:1,norway
+copenhagen,Copenhagen,DK,5,May,22,0,14,5,3,15,baltic:10;norway:9;north-eu:2;iceland:1,baltic
+copenhagen,Copenhagen,DK,6,June,21,0,14,7,0,18,norway:14;baltic:6;iceland:1,norway
+copenhagen,Copenhagen,DK,7,July,37,0,17,14,6,25,norway:21;baltic:11;iceland:3;transat:1;north-eu:1,norway
+copenhagen,Copenhagen,DK,8,August,36,2,18,10,6,22,norway:15;baltic:9;north-eu:8;transat:2;iceland:2,norway
+copenhagen,Copenhagen,DK,9,September,17,0,10,6,1,10,norway:7;baltic:4;med-west:3;iceland:1;transat:1;north-eu:1,norway
+copenhagen,Copenhagen,DK,10,October,5,0,3,2,0,3,med-west:2;baltic:2;norway:1,med-west
+dover,Dover,GB,4,April,4,0,0,2,2,4,canaries:2;north-eu:1;norway:1,canaries
+dover,Dover,GB,5,May,6,0,1,3,2,5,norway:3;north-eu:2;med-west:1,norway
+dover,Dover,GB,6,June,9,0,1,5,3,9,norway:4;baltic:4;north-eu:1,norway
+dover,Dover,GB,7,July,7,0,1,3,3,7,north-eu:4;med-west:2;norway:1,north-eu
+dover,Dover,GB,8,August,9,0,1,4,4,7,baltic:6;north-eu:2;iceland:1,baltic
+dover,Dover,GB,9,September,6,0,2,2,2,5,baltic:3;north-eu:2;med-west:1,baltic
+dover,Dover,GB,10,October,4,0,0,1,3,1,norway:3;canaries:1,norway
+durban,Durban,ZA,1,January,5,5,0,0,0,5,africa:5,africa
+durban,Durban,ZA,2,February,3,3,0,0,0,3,africa:3,africa
+durban,Durban,ZA,3,March,3,3,0,0,0,2,africa:3,africa
+durban,Durban,ZA,11,November,2,2,0,0,0,2,africa:2,africa
+durban,Durban,ZA,12,December,6,5,0,1,0,6,africa:6,africa
+fort-lauderdale,Fort Lauderdale,US,1,January,128,35,45,31,17,120,caribbean:119;south-am:5,caribbean
+fort-lauderdale,Fort Lauderdale,US,2,February,96,26,32,31,7,95,caribbean:96,caribbean
+fort-lauderdale,Fort Lauderdale,US,3,March,100,38,30,24,8,92,caribbean:94;transat:6,caribbean
+fort-lauderdale,Fort Lauderdale,US,4,April,82,33,18,12,19,52,caribbean:54;transat:18;mex-pac:7;south-am:2,caribbean
+fort-lauderdale,Fort Lauderdale,US,5,May,31,25,5,1,0,30,caribbean:30;canada:1,caribbean
+fort-lauderdale,Fort Lauderdale,US,6,June,25,19,6,0,0,25,caribbean:25,caribbean
+fort-lauderdale,Fort Lauderdale,US,7,July,26,21,5,0,0,26,caribbean:26,caribbean
+fort-lauderdale,Fort Lauderdale,US,8,August,30,20,10,0,0,30,caribbean:30,caribbean
+fort-lauderdale,Fort Lauderdale,US,9,September,27,15,12,0,0,27,caribbean:27,caribbean
+fort-lauderdale,Fort Lauderdale,US,10,October,34,16,18,0,0,34,caribbean:34,caribbean
+fort-lauderdale,Fort Lauderdale,US,11,November,105,37,37,24,7,102,caribbean:103;south-am:2,caribbean
+fort-lauderdale,Fort Lauderdale,US,12,December,99,19,40,33,7,97,caribbean:99,caribbean
+galveston,Galveston (Houston),US,1,January,45,20,23,2,0,45,caribbean:45,caribbean
+galveston,Galveston (Houston),US,2,February,40,18,20,2,0,40,caribbean:40,caribbean
+galveston,Galveston (Houston),US,3,March,42,19,20,3,0,42,caribbean:42,caribbean
+galveston,Galveston (Houston),US,4,April,39,18,18,3,0,38,caribbean:39,caribbean
+galveston,Galveston (Houston),US,5,May,34,13,20,1,0,33,caribbean:33;transat:1,caribbean
+galveston,Galveston (Houston),US,6,June,28,12,16,0,0,28,caribbean:28,caribbean
+galveston,Galveston (Houston),US,7,July,32,14,18,0,0,32,caribbean:32,caribbean
+galveston,Galveston (Houston),US,8,August,27,11,15,1,0,26,caribbean:27,caribbean
+galveston,Galveston (Houston),US,9,September,25,13,12,0,0,25,caribbean:25,caribbean
+galveston,Galveston (Houston),US,10,October,34,15,16,3,0,34,caribbean:34,caribbean
+galveston,Galveston (Houston),US,11,November,41,18,21,2,0,41,caribbean:41,caribbean
+galveston,Galveston (Houston),US,12,December,40,20,19,1,0,40,caribbean:40,caribbean
+galapagos,Galápagos (Baltra),EC,3,March,4,0,4,0,0,1,south-am:4,south-am
+galapagos,Galápagos (Baltra),EC,4,April,8,0,8,0,0,2,south-am:8,south-am
+galapagos,Galápagos (Baltra),EC,5,May,16,0,16,0,0,4,south-am:16,south-am
+galapagos,Galápagos (Baltra),EC,6,June,12,0,12,0,0,3,south-am:12,south-am
+galapagos,Galápagos (Baltra),EC,7,July,12,0,12,0,0,3,south-am:12,south-am
+galapagos,Galápagos (Baltra),EC,8,August,20,0,20,0,0,5,south-am:20,south-am
+galapagos,Galápagos (Baltra),EC,9,September,16,0,16,0,0,4,south-am:16,south-am
+galapagos,Galápagos (Baltra),EC,10,October,20,0,20,0,0,5,south-am:20,south-am
+galapagos,Galápagos (Baltra),EC,11,November,16,0,16,0,0,4,south-am:16,south-am
+galapagos,Galápagos (Baltra),EC,12,December,5,0,5,0,0,2,south-am:5,south-am
+genoa,Genoa,IT,1,January,12,1,10,0,1,11,med-west:11,med-west
+genoa,Genoa,IT,2,February,11,0,11,0,0,11,med-west:11,med-west
+genoa,Genoa,IT,3,March,18,2,16,0,0,18,med-west:18,med-west
+genoa,Genoa,IT,4,April,27,0,19,5,3,20,med-west:24;med-east:3,med-west
+genoa,Genoa,IT,5,May,25,0,22,3,0,25,med-west:25,med-west
+genoa,Genoa,IT,6,June,24,0,21,3,0,24,med-west:24,med-west
+genoa,Genoa,IT,7,July,25,0,22,3,0,25,med-west:25,med-west
+genoa,Genoa,IT,8,August,26,0,23,3,0,26,med-west:26,med-west
+genoa,Genoa,IT,9,September,25,0,22,3,0,25,med-west:25,med-west
+genoa,Genoa,IT,10,October,34,4,24,1,5,27,med-west:29;transat:4;med-east:1,med-west
+genoa,Genoa,IT,11,November,25,4,19,0,2,19,med-west:23;transat:2,med-west
+genoa,Genoa,IT,12,December,16,0,13,3,0,16,med-west:16,med-west
+gran-canaria,Gran Canaria,ES,1,January,11,0,11,0,0,9,canaries:11,canaries
+gran-canaria,Gran Canaria,ES,2,February,8,0,8,0,0,8,canaries:8,canaries
+gran-canaria,Gran Canaria,ES,3,March,8,0,8,0,0,8,canaries:8,canaries
+gran-canaria,Gran Canaria,ES,4,April,4,1,1,2,0,0,canaries:4,canaries
+gran-canaria,Gran Canaria,ES,11,November,4,0,4,0,0,2,caribbean:2;canaries:2,caribbean
+gran-canaria,Gran Canaria,ES,12,December,8,0,7,1,0,7,canaries:7;caribbean:1,canaries
+french-antilles,Guadeloupe and Martinique,FR,1,January,23,0,18,5,0,23,caribbean:23,caribbean
+french-antilles,Guadeloupe and Martinique,FR,2,February,22,0,14,4,4,18,caribbean:18;transat:4,caribbean
+french-antilles,Guadeloupe and Martinique,FR,3,March,14,0,8,1,5,8,caribbean:8;transat:6,caribbean
+french-antilles,Guadeloupe and Martinique,FR,4,April,10,0,5,3,2,5,caribbean:5;transat:4;canaries:1,caribbean
+french-antilles,Guadeloupe and Martinique,FR,5,May,4,0,4,0,0,4,caribbean:4,caribbean
+french-antilles,Guadeloupe and Martinique,FR,6,June,4,0,4,0,0,4,caribbean:4,caribbean
+french-antilles,Guadeloupe and Martinique,FR,7,July,4,0,4,0,0,4,caribbean:4,caribbean
+french-antilles,Guadeloupe and Martinique,FR,8,August,4,0,4,0,0,4,caribbean:4,caribbean
+french-antilles,Guadeloupe and Martinique,FR,9,September,4,0,4,0,0,4,caribbean:4,caribbean
+french-antilles,Guadeloupe and Martinique,FR,10,October,5,0,5,0,0,5,caribbean:5,caribbean
+french-antilles,Guadeloupe and Martinique,FR,11,November,3,0,2,1,0,3,caribbean:3,caribbean
+french-antilles,Guadeloupe and Martinique,FR,12,December,24,2,19,2,1,22,caribbean:24,caribbean
+hamburg,Hamburg,DE,1,January,8,1,5,0,2,5,north-eu:6;transat:2,north-eu
+hamburg,Hamburg,DE,2,February,4,0,4,0,0,4,north-eu:4,north-eu
+hamburg,Hamburg,DE,3,March,4,0,4,0,0,4,north-eu:4,north-eu
+hamburg,Hamburg,DE,4,April,6,1,3,1,1,4,north-eu:5;med-west:1,north-eu
+hamburg,Hamburg,DE,5,May,6,0,1,5,0,5,norway:5;iceland:1,norway
+hamburg,Hamburg,DE,6,June,7,1,1,5,0,5,norway:3;iceland:2;transat:1;north-eu:1,norway
+hamburg,Hamburg,DE,7,July,5,0,1,4,0,5,norway:3;iceland:2,norway
+hamburg,Hamburg,DE,8,August,13,1,1,8,3,7,norway:5;iceland:4;north-eu:2;transat:2,norway
+hamburg,Hamburg,DE,9,September,9,0,2,7,0,5,north-eu:4;med-west:4;norway:1,north-eu
+hamburg,Hamburg,DE,10,October,10,5,5,0,0,5,north-eu:7;norway:2;transat:1,north-eu
+hamburg,Hamburg,DE,11,November,12,1,5,1,5,5,north-eu:6;transat:5;canaries:1,north-eu
+hamburg,Hamburg,DE,12,December,5,0,4,0,1,5,north-eu:4;canaries:1,north-eu
+hong-kong,Hong Kong,HK,1,January,5,2,1,2,0,1,japan:3;asia-se:2,japan
+hong-kong,Hong Kong,HK,2,February,1,0,0,1,0,0,asia-se:1,asia-se
+hong-kong,Hong Kong,HK,3,March,1,0,0,1,0,0,asia-se:1,asia-se
+hong-kong,Hong Kong,HK,10,October,1,1,0,0,0,1,japan:1,japan
+hong-kong,Hong Kong,HK,11,November,5,4,0,1,0,5,asia-se:3;japan:2,asia-se
+hong-kong,Hong Kong,HK,12,December,6,4,1,1,0,5,asia-se:3;japan:3,asia-se
+honolulu,Honolulu,US,1,January,6,0,5,0,1,5,hawaii:6,hawaii
+honolulu,Honolulu,US,2,February,4,0,4,0,0,4,hawaii:4,hawaii
+honolulu,Honolulu,US,3,March,4,0,4,0,0,4,hawaii:4,hawaii
+honolulu,Honolulu,US,4,April,7,0,6,1,0,4,hawaii:7,hawaii
+honolulu,Honolulu,US,5,May,7,0,6,1,0,5,hawaii:7,hawaii
+honolulu,Honolulu,US,6,June,5,0,4,1,0,4,hawaii:5,hawaii
+honolulu,Honolulu,US,7,July,5,0,5,0,0,5,hawaii:5,hawaii
+honolulu,Honolulu,US,8,August,5,0,4,1,0,4,hawaii:5,hawaii
+honolulu,Honolulu,US,9,September,6,0,4,1,1,4,hawaii:5;australia:1,hawaii
+honolulu,Honolulu,US,10,October,7,0,5,0,2,5,hawaii:5;australia:2,hawaii
+honolulu,Honolulu,US,11,November,6,0,4,1,1,4,hawaii:5;australia:1,hawaii
+honolulu,Honolulu,US,12,December,4,0,4,0,0,4,hawaii:4,hawaii
+istanbul,Istanbul,TR,1,January,4,1,3,0,0,3,med-east:4,med-east
+istanbul,Istanbul,TR,2,February,4,0,4,0,0,4,med-east:4,med-east
+istanbul,Istanbul,TR,3,March,5,1,4,0,0,4,med-east:5,med-east
+istanbul,Istanbul,TR,4,April,8,1,6,1,0,5,med-east:8,med-east
+istanbul,Istanbul,TR,5,May,16,0,12,1,3,8,med-east:16,med-east
+istanbul,Istanbul,TR,6,June,11,0,9,2,0,8,med-east:11,med-east
+istanbul,Istanbul,TR,7,July,10,0,7,3,0,7,med-east:10,med-east
+istanbul,Istanbul,TR,8,August,13,0,10,2,1,9,med-east:13,med-east
+istanbul,Istanbul,TR,9,September,9,0,8,1,0,7,med-east:9,med-east
+istanbul,Istanbul,TR,10,October,20,0,12,6,2,8,med-east:20,med-east
+istanbul,Istanbul,TR,11,November,6,1,5,0,0,5,med-east:6,med-east
+istanbul,Istanbul,TR,12,December,5,0,5,0,0,5,med-east:5,med-east
+kiel,Kiel,DE,4,April,2,0,2,0,0,2,norway:2,norway
+kiel,Kiel,DE,5,May,11,0,9,2,0,11,norway:10;baltic:1,norway
+kiel,Kiel,DE,6,June,7,0,7,0,0,7,norway:7,norway
+kiel,Kiel,DE,7,July,10,0,10,0,0,10,norway:10,norway
+kiel,Kiel,DE,8,August,9,0,9,0,0,8,norway:8;baltic:1,norway
+kiel,Kiel,DE,9,September,8,0,5,3,0,5,norway:5;med-west:3,norway
+kiel,Kiel,DE,10,October,6,0,6,0,0,4,baltic:3;canaries:2;norway:1,baltic
+kusadasi,Kuşadası,TR,3,March,8,8,0,0,0,8,med-east:8,med-east
+kusadasi,Kuşadası,TR,4,April,8,8,0,0,0,8,med-east:8,med-east
+kusadasi,Kuşadası,TR,5,May,13,9,4,0,0,13,med-east:13,med-east
+kusadasi,Kuşadası,TR,6,June,13,9,4,0,0,13,med-east:13,med-east
+kusadasi,Kuşadası,TR,7,July,12,9,3,0,0,12,med-east:12,med-east
+kusadasi,Kuşadası,TR,8,August,9,9,0,0,0,9,med-east:9,med-east
+kusadasi,Kuşadası,TR,9,September,12,8,4,0,0,12,med-east:12,med-east
+kusadasi,Kuşadası,TR,10,October,10,9,1,0,0,10,med-east:10,med-east
+kusadasi,Kuşadası,TR,11,November,8,6,1,0,1,6,med-east:6;med-west:2,med-east
+la-romana,La Romana (Dominican Republic),DO,1,January,17,0,9,8,0,17,caribbean:17,caribbean
+la-romana,La Romana (Dominican Republic),DO,2,February,16,0,8,5,3,13,caribbean:13;transat:3,caribbean
+la-romana,La Romana (Dominican Republic),DO,3,March,9,0,5,2,2,5,caribbean:5;transat:4,caribbean
+la-romana,La Romana (Dominican Republic),DO,4,April,7,2,4,1,0,5,caribbean:7,caribbean
+la-romana,La Romana (Dominican Republic),DO,5,May,5,0,5,0,0,5,caribbean:5,caribbean
+la-romana,La Romana (Dominican Republic),DO,6,June,6,0,4,2,0,6,caribbean:6,caribbean
+la-romana,La Romana (Dominican Republic),DO,7,July,4,0,4,0,0,4,caribbean:4,caribbean
+la-romana,La Romana (Dominican Republic),DO,8,August,5,0,5,0,0,5,caribbean:5,caribbean
+la-romana,La Romana (Dominican Republic),DO,9,September,4,0,4,0,0,4,caribbean:4,caribbean
+la-romana,La Romana (Dominican Republic),DO,10,October,5,0,4,1,0,5,caribbean:5,caribbean
+la-romana,La Romana (Dominican Republic),DO,11,November,5,2,3,0,0,3,caribbean:5,caribbean
+la-romana,La Romana (Dominican Republic),DO,12,December,8,0,6,2,0,8,caribbean:8,caribbean
+le-havre,Le Havre,FR,1,January,4,0,4,0,0,4,north-eu:4,north-eu
+le-havre,Le Havre,FR,2,February,4,0,4,0,0,4,north-eu:4,north-eu
+le-havre,Le Havre,FR,3,March,4,0,4,0,0,4,north-eu:4,north-eu
+le-havre,Le Havre,FR,4,April,4,1,3,0,0,3,north-eu:4,north-eu
+le-havre,Le Havre,FR,5,May,1,0,1,0,0,0,north-eu:1,north-eu
+le-havre,Le Havre,FR,6,June,1,0,1,0,0,0,transat:1,transat
+le-havre,Le Havre,FR,7,July,1,0,0,1,0,0,norway:1,norway
+le-havre,Le Havre,FR,9,September,2,0,0,1,1,0,med-west:1;med-east:1,med-west
+le-havre,Le Havre,FR,10,October,2,1,1,0,0,2,north-eu:2,north-eu
+le-havre,Le Havre,FR,11,November,7,0,4,2,1,4,north-eu:4;transat:3,north-eu
+le-havre,Le Havre,FR,12,December,5,0,5,0,0,5,north-eu:5,north-eu
+lisbon,Lisbon,PT,1,January,4,0,2,1,1,2,canaries:4,canaries
+lisbon,Lisbon,PT,2,February,4,1,1,2,0,0,med-west:2;north-eu:1,med-west
+lisbon,Lisbon,PT,3,March,2,0,2,0,0,0,med-west:2,med-west
+lisbon,Lisbon,PT,4,April,6,1,1,4,0,0,north-eu:3;med-west:3,north-eu
+lisbon,Lisbon,PT,5,May,7,0,4,2,1,0,north-eu:3;med-west:2;baltic:1;canaries:1,north-eu
+lisbon,Lisbon,PT,6,June,9,0,3,4,2,3,med-west:5;north-eu:3;norway:1,med-west
+lisbon,Lisbon,PT,7,July,6,0,3,3,0,3,med-west:6,med-west
+lisbon,Lisbon,PT,8,August,8,0,1,6,1,4,med-west:6;north-eu:1;transat:1,med-west
+lisbon,Lisbon,PT,9,September,10,0,3,6,1,2,med-west:6;med-east:2;canaries:2,med-west
+lisbon,Lisbon,PT,10,October,3,0,1,2,0,0,canaries:2;med-west:1,canaries
+lisbon,Lisbon,PT,11,November,5,0,0,2,3,0,transat:3;north-eu:1;canaries:1,transat
+lisbon,Lisbon,PT,12,December,4,0,2,2,0,1,med-west:4,med-west
+los-angeles,Los Angeles (Long Beach),US,1,January,40,11,20,0,9,34,mex-pac:31;hawaii:6;alaska:2,mex-pac
+los-angeles,Los Angeles (Long Beach),US,2,February,29,9,17,0,3,28,mex-pac:26;hawaii:3,mex-pac
+los-angeles,Los Angeles (Long Beach),US,3,March,30,9,20,0,1,29,mex-pac:30,mex-pac
+los-angeles,Los Angeles (Long Beach),US,4,April,44,15,22,3,4,36,mex-pac:36;hawaii:2;alaska:1;canaries:1,mex-pac
+los-angeles,Los Angeles (Long Beach),US,5,May,34,21,9,2,2,22,mex-pac:22;alaska:4;canaries:1,mex-pac
+los-angeles,Los Angeles (Long Beach),US,6,June,20,16,4,0,0,20,mex-pac:20,mex-pac
+los-angeles,Los Angeles (Long Beach),US,7,July,22,16,5,0,1,21,mex-pac:21;alaska:1,mex-pac
+los-angeles,Los Angeles (Long Beach),US,8,August,22,18,4,0,0,22,mex-pac:22,mex-pac
+los-angeles,Los Angeles (Long Beach),US,9,September,28,16,5,0,7,23,mex-pac:23;hawaii:3;alaska:1;med-west:1,mex-pac
+los-angeles,Los Angeles (Long Beach),US,10,October,47,19,19,3,6,42,mex-pac:44;hawaii:3,mex-pac
+los-angeles,Los Angeles (Long Beach),US,11,November,30,12,16,0,2,29,mex-pac:27;hawaii:2;alaska:1,mex-pac
+los-angeles,Los Angeles (Long Beach),US,12,December,37,16,17,1,3,35,mex-pac:36;hawaii:1,mex-pac
+marseille,Marseille,FR,1,January,21,2,17,2,0,19,med-west:21,med-west
+marseille,Marseille,FR,2,February,17,0,16,1,0,17,med-west:17,med-west
+marseille,Marseille,FR,3,March,26,3,22,1,0,25,med-west:26,med-west
+marseille,Marseille,FR,4,April,38,10,23,4,1,33,med-west:35;med-east:2,med-west
+marseille,Marseille,FR,5,May,47,4,35,8,0,43,med-west:44;med-east:2;north-eu:1,med-west
+marseille,Marseille,FR,6,June,31,0,29,2,0,30,med-west:31,med-west
+marseille,Marseille,FR,7,July,35,0,32,3,0,34,med-west:35,med-west
+marseille,Marseille,FR,8,August,36,0,33,3,0,35,med-west:36,med-west
+marseille,Marseille,FR,9,September,35,0,29,5,1,34,med-west:34;med-east:1,med-west
+marseille,Marseille,FR,10,October,48,8,30,6,4,44,med-west:42;med-east:3;transat:3,med-west
+marseille,Marseille,FR,11,November,51,6,27,3,15,30,med-west:35;transat:11;canaries:2,med-west
+marseille,Marseille,FR,12,December,29,4,18,4,3,23,med-west:25;transat:4,med-west
+miami,Miami,US,1,January,140,39,68,23,10,128,caribbean:137;transat:1;south-am:1;australia:1,caribbean
+miami,Miami,US,2,February,124,43,56,21,4,120,caribbean:124,caribbean
+miami,Miami,US,3,March,158,62,55,26,15,146,caribbean:151;transat:7,caribbean
+miami,Miami,US,4,April,120,53,42,13,12,101,caribbean:102;transat:14;north-eu:2;south-am:1;med-west:1,caribbean
+miami,Miami,US,5,May,98,48,39,9,2,91,caribbean:93;transat:5,caribbean
+miami,Miami,US,6,June,78,45,29,4,0,78,caribbean:78,caribbean
+miami,Miami,US,7,July,92,50,37,5,0,92,caribbean:92,caribbean
+miami,Miami,US,8,August,80,43,33,4,0,79,caribbean:80,caribbean
+miami,Miami,US,9,September,68,36,28,4,0,68,caribbean:68,caribbean
+miami,Miami,US,10,October,90,40,37,7,6,88,caribbean:89;hawaii:1,caribbean
+miami,Miami,US,11,November,133,40,57,27,9,129,caribbean:133,caribbean
+miami,Miami,US,12,December,154,47,62,29,16,143,caribbean:151;transat:2;south-am:1,caribbean
+montevideo,Montevideo,UY,1,January,7,0,7,0,0,7,south-am:7,south-am
+montevideo,Montevideo,UY,2,February,7,0,6,1,0,7,south-am:7,south-am
+montevideo,Montevideo,UY,3,March,7,3,4,0,0,6,south-am:7,south-am
+montevideo,Montevideo,UY,12,December,1,0,1,0,0,1,south-am:1,south-am
+malaga,Málaga,ES,1,January,1,1,0,0,0,0,med-west:1,med-west
+malaga,Málaga,ES,2,February,2,0,2,0,0,0,med-west:2,med-west
+malaga,Málaga,ES,3,March,1,0,1,0,0,0,med-west:1,med-west
+malaga,Málaga,ES,4,April,2,0,1,1,0,1,med-west:2,med-west
+malaga,Málaga,ES,5,May,4,0,0,4,0,4,med-west:4,med-west
+malaga,Málaga,ES,6,June,3,0,0,3,0,3,med-west:3,med-west
+malaga,Málaga,ES,7,July,3,0,0,3,0,3,med-west:3,med-west
+malaga,Málaga,ES,8,August,3,0,0,3,0,3,med-west:3,med-west
+malaga,Málaga,ES,9,September,3,0,0,3,0,3,med-west:3,med-west
+malaga,Málaga,ES,11,November,1,1,0,0,0,0,med-west:1,med-west
+malaga,Málaga,ES,12,December,2,0,0,2,0,0,transat:2,transat
+naples,Naples,IT,1,January,4,0,4,0,0,4,med-west:4,med-west
+naples,Naples,IT,2,February,5,1,4,0,0,4,med-west:5,med-west
+naples,Naples,IT,3,March,6,0,6,0,0,6,med-west:6,med-west
+naples,Naples,IT,4,April,9,0,9,0,0,8,med-west:8;med-east:1,med-west
+naples,Naples,IT,5,May,18,0,18,0,0,18,med-west:14;med-east:4,med-west
+naples,Naples,IT,6,June,17,0,17,0,0,17,med-west:13;med-east:4,med-west
+naples,Naples,IT,7,July,18,0,18,0,0,18,med-west:13;med-east:5,med-west
+naples,Naples,IT,8,August,17,0,17,0,0,17,med-west:13;med-east:4,med-west
+naples,Naples,IT,9,September,18,0,18,0,0,18,med-west:13;med-east:5,med-west
+naples,Naples,IT,10,October,18,0,16,0,2,16,med-west:13;med-east:3;transat:2,med-west
+naples,Naples,IT,11,November,9,0,9,0,0,7,med-west:9,med-west
+naples,Naples,IT,12,December,4,0,4,0,0,4,med-west:4,med-west
+new-orleans,New Orleans,US,1,January,21,6,15,0,0,21,caribbean:21,caribbean
+new-orleans,New Orleans,US,2,February,16,6,10,0,0,16,caribbean:16,caribbean
+new-orleans,New Orleans,US,3,March,19,7,12,0,0,19,caribbean:19,caribbean
+new-orleans,New Orleans,US,4,April,15,6,7,1,1,13,caribbean:14;med-west:1,caribbean
+new-orleans,New Orleans,US,5,May,12,7,5,0,0,12,caribbean:12,caribbean
+new-orleans,New Orleans,US,6,June,10,6,4,0,0,10,caribbean:10,caribbean
+new-orleans,New Orleans,US,7,July,11,7,4,0,0,11,caribbean:11,caribbean
+new-orleans,New Orleans,US,8,August,12,7,5,0,0,12,caribbean:12,caribbean
+new-orleans,New Orleans,US,9,September,10,6,4,0,0,10,caribbean:10,caribbean
+new-orleans,New Orleans,US,10,October,12,7,5,0,0,12,caribbean:12,caribbean
+new-orleans,New Orleans,US,11,November,15,6,9,0,0,15,caribbean:15,caribbean
+new-orleans,New Orleans,US,12,December,16,7,9,0,0,16,caribbean:16,caribbean
+new-york,New York,US,1,January,9,0,3,4,2,6,caribbean:6;transat:1;south-am:1;hawaii:1,caribbean
+new-york,New York,US,2,February,7,0,6,1,0,7,caribbean:7,caribbean
+new-york,New York,US,3,March,8,0,7,1,0,8,caribbean:6;canada:2,caribbean
+new-york,New York,US,4,April,12,2,6,1,3,8,canada:5;caribbean:5;transat:2,canada
+new-york,New York,US,5,May,19,2,16,0,1,18,canada:13;caribbean:4;norway:1;transat:1,canada
+new-york,New York,US,6,June,24,6,16,1,1,22,canada:13;caribbean:8;north-eu:1;transat:1;iceland:1,canada
+new-york,New York,US,7,July,25,7,15,2,1,22,canada:13;caribbean:7;transat:3;norway:1;north-eu:1,canada
+new-york,New York,US,8,August,21,6,13,1,1,20,canada:11;caribbean:8;iceland:1;transat:1,canada
+new-york,New York,US,9,September,32,12,13,5,2,25,canada:26;caribbean:4;transat:2,canada
+new-york,New York,US,10,October,39,12,16,4,7,26,canada:24;caribbean:5;transat:3;north-eu:2;med-east:2;norway:1,canada
+new-york,New York,US,11,November,12,0,6,4,2,9,caribbean:9;transat:2;north-eu:1,caribbean
+new-york,New York,US,12,December,7,0,3,3,1,6,caribbean:6;transat:1,caribbean
+palermo,Palermo,IT,1,January,8,0,8,0,0,8,med-west:8,med-west
+palermo,Palermo,IT,2,February,6,0,6,0,0,6,med-west:6,med-west
+palermo,Palermo,IT,3,March,9,0,9,0,0,9,med-west:9,med-west
+palermo,Palermo,IT,4,April,16,2,14,0,0,14,med-west:16,med-west
+palermo,Palermo,IT,5,May,18,1,17,0,0,17,med-west:18,med-west
+palermo,Palermo,IT,6,June,16,0,16,0,0,16,med-west:16,med-west
+palermo,Palermo,IT,7,July,19,0,19,0,0,19,med-west:19,med-west
+palermo,Palermo,IT,8,August,17,0,17,0,0,17,med-west:17,med-west
+palermo,Palermo,IT,9,September,18,0,18,0,0,18,med-west:18,med-west
+palermo,Palermo,IT,10,October,18,1,17,0,0,17,med-west:18,med-west
+palermo,Palermo,IT,11,November,8,1,6,0,1,6,med-west:7;transat:1,med-west
+palermo,Palermo,IT,12,December,10,0,10,0,0,10,med-west:10,med-west
+port-canaveral,Port Canaveral (Orlando),US,1,January,108,52,50,6,0,108,caribbean:108,caribbean
+port-canaveral,Port Canaveral (Orlando),US,2,February,99,58,39,2,0,99,caribbean:99,caribbean
+port-canaveral,Port Canaveral (Orlando),US,3,March,109,62,41,4,2,107,caribbean:107;transat:2,caribbean
+port-canaveral,Port Canaveral (Orlando),US,4,April,101,58,36,7,0,98,caribbean:98;transat:3,caribbean
+port-canaveral,Port Canaveral (Orlando),US,5,May,97,54,38,5,0,97,caribbean:97,caribbean
+port-canaveral,Port Canaveral (Orlando),US,6,June,90,58,28,4,0,90,caribbean:90,caribbean
+port-canaveral,Port Canaveral (Orlando),US,7,July,99,62,31,6,0,99,caribbean:99,caribbean
+port-canaveral,Port Canaveral (Orlando),US,8,August,96,62,30,4,0,96,caribbean:96,caribbean
+port-canaveral,Port Canaveral (Orlando),US,9,September,86,52,30,4,0,86,caribbean:86,caribbean
+port-canaveral,Port Canaveral (Orlando),US,10,October,97,54,39,3,1,97,caribbean:97,caribbean
+port-canaveral,Port Canaveral (Orlando),US,11,November,105,55,45,5,0,104,caribbean:105,caribbean
+port-canaveral,Port Canaveral (Orlando),US,12,December,99,44,48,7,0,99,caribbean:99,caribbean
+ravenna,Ravenna,IT,5,May,6,0,5,1,0,0,med-east:6,med-east
+ravenna,Ravenna,IT,6,June,6,0,4,2,0,0,med-east:5;med-west:1,med-east
+ravenna,Ravenna,IT,7,July,7,0,5,2,0,0,med-east:5;med-west:2,med-east
+ravenna,Ravenna,IT,8,August,7,0,5,2,0,0,med-east:6;med-west:1,med-east
+ravenna,Ravenna,IT,9,September,5,0,3,2,0,0,med-east:3;med-west:2,med-east
+ravenna,Ravenna,IT,10,October,7,0,2,5,0,0,med-east:6;med-west:1,med-east
+ravenna,Ravenna,IT,11,November,1,0,0,1,0,0,med-west:1,med-west
+reykjavik,Reykjavik,IS,5,May,2,0,1,1,0,0,iceland:2,iceland
+reykjavik,Reykjavik,IS,6,June,7,0,2,3,2,0,iceland:5;north-eu:1;norway:1,iceland
+reykjavik,Reykjavik,IS,7,July,21,0,5,7,9,12,iceland:19;north-eu:1;norway:1,iceland
+reykjavik,Reykjavik,IS,8,August,9,0,3,4,2,3,iceland:6;canada:1;north-eu:1;norway:1,iceland
+reykjavik,Reykjavik,IS,9,September,4,0,0,3,1,0,iceland:2;canada:2,iceland
+rio,Rio de Janeiro,BR,1,January,10,0,10,0,0,10,south-am:10,south-am
+rio,Rio de Janeiro,BR,2,February,12,0,10,1,1,10,south-am:12,south-am
+rio,Rio de Janeiro,BR,3,March,15,3,6,0,6,5,south-am:9;transat:5;caribbean:1,south-am
+rio,Rio de Janeiro,BR,4,April,12,0,0,2,10,0,transat:11;canaries:1,transat
+rio,Rio de Janeiro,BR,10,October,1,0,0,0,1,0,south-am:1,south-am
+rio,Rio de Janeiro,BR,11,November,2,2,0,0,0,0,south-am:1,south-am
+rio,Rio de Janeiro,BR,12,December,7,1,6,0,0,6,south-am:6,south-am
+civitavecchia,Rome (Civitavecchia),IT,1,January,19,1,12,3,3,12,med-west:16;med-east:3,med-west
+civitavecchia,Rome (Civitavecchia),IT,2,February,11,0,10,0,1,9,med-west:10;canaries:1,med-west
+civitavecchia,Rome (Civitavecchia),IT,3,March,18,0,16,1,1,14,med-west:16;med-east:2,med-west
+civitavecchia,Rome (Civitavecchia),IT,4,April,38,5,28,4,1,26,med-west:26;med-east:12,med-west
+civitavecchia,Rome (Civitavecchia),IT,5,May,84,2,58,15,9,49,med-west:53;med-east:31,med-west
+civitavecchia,Rome (Civitavecchia),IT,6,June,70,0,52,14,4,50,med-west:48;med-east:22,med-west
+civitavecchia,Rome (Civitavecchia),IT,7,July,79,0,56,17,6,54,med-west:48;med-east:31,med-west
+civitavecchia,Rome (Civitavecchia),IT,8,August,71,0,53,13,5,45,med-west:48;med-east:23,med-west
+civitavecchia,Rome (Civitavecchia),IT,9,September,73,0,51,15,7,48,med-west:50;med-east:23,med-west
+civitavecchia,Rome (Civitavecchia),IT,10,October,75,2,48,17,8,42,med-west:41;med-east:27;transat:7,med-west
+civitavecchia,Rome (Civitavecchia),IT,11,November,24,3,12,1,8,12,med-west:15;transat:4;med-east:1;canaries:1,med-west
+civitavecchia,Rome (Civitavecchia),IT,12,December,27,1,19,4,3,16,med-west:20;canaries:5;med-east:2,med-west
+rotterdam,Rotterdam,NL,1,January,4,0,4,0,0,4,north-eu:4,north-eu
+rotterdam,Rotterdam,NL,2,February,4,0,4,0,0,4,north-eu:4,north-eu
+rotterdam,Rotterdam,NL,3,March,5,0,5,0,0,5,north-eu:5,north-eu
+rotterdam,Rotterdam,NL,4,April,12,1,5,4,2,10,norway:6;north-eu:3;canaries:2;transat:1,norway
+rotterdam,Rotterdam,NL,5,May,14,0,3,6,5,13,norway:10;north-eu:2;baltic:1;iceland:1,norway
+rotterdam,Rotterdam,NL,6,June,10,0,3,5,2,9,norway:6;iceland:2;baltic:2,norway
+rotterdam,Rotterdam,NL,7,July,8,0,3,3,2,6,norway:3;iceland:3;med-west:2,norway
+rotterdam,Rotterdam,NL,8,August,12,0,4,6,2,6,norway:5;iceland:3;baltic:3;north-eu:1,norway
+rotterdam,Rotterdam,NL,9,September,6,0,3,2,1,6,norway:6,norway
+rotterdam,Rotterdam,NL,10,October,11,0,2,4,5,8,norway:7;canaries:1;north-eu:1;med-west:1;med-east:1,norway
+rotterdam,Rotterdam,NL,11,November,3,0,3,0,0,3,north-eu:3,north-eu
+rotterdam,Rotterdam,NL,12,December,4,0,3,0,1,3,north-eu:3;transat:1,north-eu
+san-diego,San Diego,US,1,January,29,13,10,1,5,27,mex-pac:26;hawaii:3,mex-pac
+san-diego,San Diego,US,2,February,18,13,3,0,2,17,mex-pac:17;hawaii:1,mex-pac
+san-diego,San Diego,US,3,March,22,13,5,2,2,19,mex-pac:21;hawaii:1,mex-pac
+san-diego,San Diego,US,4,April,17,11,5,1,0,13,mex-pac:14,mex-pac
+san-diego,San Diego,US,5,May,5,2,1,0,2,0,south-am:1;north-eu:1;alaska:1,south-am
+san-diego,San Diego,US,9,September,3,3,0,0,0,3,mex-pac:3,mex-pac
+san-diego,San Diego,US,10,October,17,7,5,0,5,13,mex-pac:14;hawaii:1;south-am:1;caribbean:1,mex-pac
+san-diego,San Diego,US,11,November,11,5,4,2,0,10,mex-pac:11,mex-pac
+san-diego,San Diego,US,12,December,17,6,6,4,1,16,mex-pac:17,mex-pac
+san-juan,San Juan (Puerto Rico),PR,1,January,42,1,33,6,2,36,caribbean:42,caribbean
+san-juan,San Juan (Puerto Rico),PR,2,February,34,0,26,5,3,29,caribbean:34,caribbean
+san-juan,San Juan (Puerto Rico),PR,3,March,26,0,21,4,1,20,caribbean:25;transat:1,caribbean
+san-juan,San Juan (Puerto Rico),PR,4,April,9,2,3,2,2,2,caribbean:7;transat:2,caribbean
+san-juan,San Juan (Puerto Rico),PR,5,May,5,0,5,0,0,5,caribbean:5,caribbean
+san-juan,San Juan (Puerto Rico),PR,6,June,4,0,4,0,0,4,caribbean:4,caribbean
+san-juan,San Juan (Puerto Rico),PR,7,July,5,0,5,0,0,5,caribbean:5,caribbean
+san-juan,San Juan (Puerto Rico),PR,8,August,4,0,4,0,0,4,caribbean:4,caribbean
+san-juan,San Juan (Puerto Rico),PR,9,September,4,0,4,0,0,4,caribbean:4,caribbean
+san-juan,San Juan (Puerto Rico),PR,10,October,7,0,7,0,0,7,caribbean:7,caribbean
+san-juan,San Juan (Puerto Rico),PR,11,November,29,0,25,4,0,23,caribbean:29,caribbean
+san-juan,San Juan (Puerto Rico),PR,12,December,24,0,18,3,3,19,caribbean:24,caribbean
+santos,Santos (São Paulo),BR,1,January,20,5,15,0,0,19,south-am:20,south-am
+santos,Santos (São Paulo),BR,2,February,20,8,12,0,0,20,south-am:20,south-am
+santos,Santos (São Paulo),BR,3,March,26,13,6,1,6,17,south-am:19;transat:7,south-am
+santos,Santos (São Paulo),BR,4,April,14,3,1,1,9,1,transat:10;south-am:4,transat
+santos,Santos (São Paulo),BR,11,November,11,11,0,0,0,10,south-am:11,south-am
+santos,Santos (São Paulo),BR,12,December,31,20,11,0,0,26,south-am:31,south-am
+savona,Savona,IT,1,January,8,0,6,2,0,8,med-west:8,med-west
+savona,Savona,IT,2,February,7,0,6,1,0,6,med-west:7,med-west
+savona,Savona,IT,3,March,11,2,8,1,0,11,med-west:11,med-west
+savona,Savona,IT,4,April,18,9,8,1,0,13,med-west:13;med-east:5,med-west
+savona,Savona,IT,5,May,21,5,13,3,0,19,med-west:20;med-east:1,med-west
+savona,Savona,IT,6,June,8,0,8,0,0,8,med-west:8,med-west
+savona,Savona,IT,7,July,11,1,9,1,0,11,med-west:11,med-west
+savona,Savona,IT,8,August,8,0,8,0,0,8,med-west:8,med-west
+savona,Savona,IT,9,September,8,0,6,2,0,7,med-west:7;med-east:1,med-west
+savona,Savona,IT,10,October,20,5,6,6,3,17,med-west:15;transat:3;med-east:2,med-west
+savona,Savona,IT,11,November,21,5,6,4,6,10,med-west:12;canaries:4;transat:2,med-west
+savona,Savona,IT,12,December,11,1,6,1,3,7,med-west:7;transat:4,med-west
+seattle,Seattle,US,4,April,8,0,7,0,1,8,alaska:7;hawaii:1,alaska
+seattle,Seattle,US,5,May,58,0,56,2,0,58,alaska:58,alaska
+seattle,Seattle,US,6,June,56,0,53,2,1,56,alaska:56,alaska
+seattle,Seattle,US,7,July,69,0,69,0,0,69,alaska:69,alaska
+seattle,Seattle,US,8,August,62,0,58,4,0,61,alaska:62,alaska
+seattle,Seattle,US,9,September,50,0,38,5,7,37,alaska:44;hawaii:3;mex-pac:2;japan:1,alaska
+seattle,Seattle,US,10,October,7,1,4,0,2,4,alaska:4;mex-pac:1;australia:1,alaska
+shanghai,Shanghai,CN,1,January,5,4,1,0,0,5,japan:5,japan
+shanghai,Shanghai,CN,2,February,16,13,3,0,0,16,japan:16,japan
+shanghai,Shanghai,CN,3,March,10,8,2,0,0,10,japan:10,japan
+shanghai,Shanghai,CN,4,April,5,4,1,0,0,5,japan:5,japan
+shanghai,Shanghai,CN,5,May,5,4,1,0,0,4,japan:5,japan
+shanghai,Shanghai,CN,6,June,6,5,1,0,0,6,japan:6,japan
+shanghai,Shanghai,CN,7,July,6,5,1,0,0,6,japan:6,japan
+shanghai,Shanghai,CN,8,August,16,12,3,1,0,16,japan:16,japan
+shanghai,Shanghai,CN,9,September,14,9,5,0,0,14,japan:14,japan
+shanghai,Shanghai,CN,10,October,5,2,2,1,0,3,japan:5,japan
+singapore,Singapore,SG,1,January,14,5,0,9,0,9,asia-se:14,asia-se
+singapore,Singapore,SG,2,February,25,5,3,7,10,9,asia-se:15;japan:10,asia-se
+singapore,Singapore,SG,3,March,19,10,0,3,6,10,asia-se:15,asia-se
+singapore,Singapore,SG,4,April,7,2,0,2,3,2,asia-se:4;japan:2,asia-se
+singapore,Singapore,SG,5,May,8,7,0,0,1,7,asia-se:7;japan:1,asia-se
+singapore,Singapore,SG,6,June,8,8,0,0,0,8,asia-se:8,asia-se
+singapore,Singapore,SG,7,July,9,9,0,0,0,9,asia-se:9,asia-se
+singapore,Singapore,SG,8,August,8,8,0,0,0,8,asia-se:8,asia-se
+singapore,Singapore,SG,9,September,11,8,0,1,2,8,asia-se:11,asia-se
+singapore,Singapore,SG,10,October,12,9,1,1,1,9,asia-se:11;japan:1,asia-se
+singapore,Singapore,SG,11,November,14,6,1,6,1,8,asia-se:14,asia-se
+singapore,Singapore,SG,12,December,15,8,1,4,2,11,asia-se:15,asia-se
+southampton,Southampton,GB,1,January,16,1,8,1,6,10,north-eu:9;transat:3;canaries:2,north-eu
+southampton,Southampton,GB,2,February,10,1,6,2,1,10,north-eu:7;canaries:2;norway:1,north-eu
+southampton,Southampton,GB,3,March,13,1,7,4,1,13,north-eu:8;norway:3;med-west:2,north-eu
+southampton,Southampton,GB,4,April,19,4,5,9,1,16,north-eu:10;norway:4;canaries:3;med-west:2,north-eu
+southampton,Southampton,GB,5,May,47,3,17,16,11,32,north-eu:18;norway:15;med-east:4;med-west:3;baltic:3;iceland:2;transat:1;canaries:1,north-eu
+southampton,Southampton,GB,6,June,39,2,15,15,7,30,norway:14;north-eu:14;iceland:6;transat:3;baltic:2,norway
+southampton,Southampton,GB,7,July,46,2,19,19,6,35,norway:18;north-eu:16;med-west:4;transat:3;iceland:3;baltic:2,norway
+southampton,Southampton,GB,8,August,47,9,17,15,6,37,north-eu:21;norway:12;iceland:5;transat:5;med-west:2;baltic:1;canaries:1,north-eu
+southampton,Southampton,GB,9,September,40,2,15,15,8,27,north-eu:20;transat:7;norway:5;med-east:3;baltic:2;med-west:2;canaries:1,north-eu
+southampton,Southampton,GB,10,October,35,7,9,14,5,25,north-eu:17;transat:7;canaries:6;norway:4,north-eu
+southampton,Southampton,GB,11,November,20,4,8,4,4,13,north-eu:10;transat:4;canaries:3;med-west:2;norway:1,north-eu
+southampton,Southampton,GB,12,December,13,1,8,3,1,11,north-eu:9;canaries:3;transat:1,north-eu
+sydney,Sydney,AU,1,January,24,7,4,8,5,16,australia:19;asia-se:1,australia
+sydney,Sydney,AU,2,February,25,0,4,8,13,9,australia:12;asia-se:8;japan:3,australia
+sydney,Sydney,AU,3,March,26,5,5,7,9,15,australia:18;hawaii:5;japan:2;asia-se:1,australia
+sydney,Sydney,AU,4,April,18,5,4,4,5,10,australia:17;hawaii:1,australia
+sydney,Sydney,AU,5,May,7,4,2,1,0,6,australia:7,australia
+sydney,Sydney,AU,6,June,9,4,1,1,3,6,australia:6;alaska:2;hawaii:1,australia
+sydney,Sydney,AU,7,July,5,2,1,1,1,4,australia:4;asia-se:1,australia
+sydney,Sydney,AU,8,August,4,2,2,0,0,4,australia:4,australia
+sydney,Sydney,AU,9,September,6,3,1,1,1,6,australia:5;hawaii:1,australia
+sydney,Sydney,AU,10,October,23,7,7,6,3,18,australia:23,australia
+sydney,Sydney,AU,11,November,20,8,4,4,4,15,australia:18,australia
+sydney,Sydney,AU,12,December,21,5,5,9,2,18,australia:19;asia-se:2,australia
+tampa,Tampa,US,1,January,32,15,14,3,0,32,caribbean:32,caribbean
+tampa,Tampa,US,2,February,24,8,14,2,0,24,caribbean:24,caribbean
+tampa,Tampa,US,3,March,32,14,18,0,0,32,caribbean:32,caribbean
+tampa,Tampa,US,4,April,22,11,8,1,2,19,caribbean:22,caribbean
+tampa,Tampa,US,5,May,17,14,3,0,0,17,caribbean:17,caribbean
+tampa,Tampa,US,6,June,16,10,6,0,0,16,caribbean:16,caribbean
+tampa,Tampa,US,7,July,19,12,7,0,0,19,caribbean:19,caribbean
+tampa,Tampa,US,8,August,17,10,7,0,0,17,caribbean:17,caribbean
+tampa,Tampa,US,9,September,17,11,6,0,0,17,caribbean:17,caribbean
+tampa,Tampa,US,10,October,20,11,9,0,0,20,caribbean:20,caribbean
+tampa,Tampa,US,11,November,34,19,14,1,0,34,caribbean:34,caribbean
+tampa,Tampa,US,12,December,24,12,11,1,0,24,caribbean:24,caribbean
+tenerife,Tenerife,ES,1,January,14,0,14,0,0,14,canaries:14,canaries
+tenerife,Tenerife,ES,2,February,12,0,12,0,0,12,canaries:12,canaries
+tenerife,Tenerife,ES,3,March,16,1,12,2,1,13,canaries:16,canaries
+tenerife,Tenerife,ES,4,April,4,2,2,0,0,0,med-west:3;canaries:1,med-west
+tenerife,Tenerife,ES,11,November,3,0,1,2,0,1,south-am:2;canaries:1,south-am
+tenerife,Tenerife,ES,12,December,11,1,10,0,0,10,canaries:11,canaries
+tokyo,Tokyo (Yokohama),JP,1,January,3,1,1,1,0,0,japan:3,japan
+tokyo,Tokyo (Yokohama),JP,2,February,3,0,0,2,1,2,japan:3,japan
+tokyo,Tokyo (Yokohama),JP,3,March,25,1,3,13,8,21,japan:24;alaska:1,japan
+tokyo,Tokyo (Yokohama),JP,4,April,25,1,1,11,12,13,japan:16;alaska:8,japan
+tokyo,Tokyo (Yokohama),JP,5,May,15,0,4,7,4,11,japan:14;alaska:1,japan
+tokyo,Tokyo (Yokohama),JP,6,June,14,1,2,5,6,13,japan:14,japan
+tokyo,Tokyo (Yokohama),JP,7,July,14,0,2,6,6,14,japan:14,japan
+tokyo,Tokyo (Yokohama),JP,8,August,16,0,1,9,6,15,japan:16,japan
+tokyo,Tokyo (Yokohama),JP,9,September,15,0,2,7,6,9,japan:15,japan
+tokyo,Tokyo (Yokohama),JP,10,October,25,0,1,15,9,16,japan:25,japan
+tokyo,Tokyo (Yokohama),JP,11,November,3,1,2,0,0,0,japan:3,japan
+trieste,Trieste,IT,4,April,5,1,2,1,1,1,med-east:5,med-east
+trieste,Trieste,IT,5,May,12,0,5,3,4,4,med-east:11;med-west:1,med-east
+trieste,Trieste,IT,6,June,11,0,6,2,3,5,med-east:11,med-east
+trieste,Trieste,IT,7,July,7,0,5,1,1,5,med-east:7,med-east
+trieste,Trieste,IT,8,August,15,0,7,3,5,6,med-east:15,med-east
+trieste,Trieste,IT,9,September,11,0,4,2,5,4,med-east:11,med-east
+trieste,Trieste,IT,10,October,14,1,10,0,3,7,med-east:13;transat:1,med-east
+trieste,Trieste,IT,11,November,4,1,3,0,0,3,med-east:4,med-east
+valencia,Valencia,ES,1,January,4,0,2,2,0,4,med-west:4,med-west
+valencia,Valencia,ES,2,February,8,4,4,0,0,4,med-west:8,med-west
+valencia,Valencia,ES,3,March,4,0,4,0,0,4,med-west:4,med-west
+valencia,Valencia,ES,4,April,4,0,4,0,0,4,med-west:4,med-west
+valencia,Valencia,ES,5,May,4,0,4,0,0,4,med-west:4,med-west
+valencia,Valencia,ES,6,June,4,0,4,0,0,4,med-west:4,med-west
+valencia,Valencia,ES,7,July,5,0,5,0,0,5,med-west:5,med-west
+valencia,Valencia,ES,8,August,4,0,4,0,0,4,med-west:4,med-west
+valencia,Valencia,ES,9,September,5,0,5,0,0,5,med-west:5,med-west
+valencia,Valencia,ES,10,October,4,0,4,0,0,4,med-west:4,med-west
+valencia,Valencia,ES,11,November,5,0,5,0,0,4,med-west:5,med-west
+valencia,Valencia,ES,12,December,4,0,4,0,0,4,med-west:4,med-west
+vancouver,Vancouver,CA,4,April,7,3,2,0,2,4,alaska:4;hawaii:1,alaska
+vancouver,Vancouver,CA,5,May,109,2,92,15,0,45,alaska:107,alaska
+vancouver,Vancouver,CA,6,June,113,0,94,19,0,50,alaska:113,alaska
+vancouver,Vancouver,CA,7,July,128,0,108,20,0,49,alaska:128,alaska
+vancouver,Vancouver,CA,8,August,114,0,97,17,0,49,alaska:114,alaska
+vancouver,Vancouver,CA,9,September,70,5,41,10,14,29,alaska:54;hawaii:6;mex-pac:5,alaska
+vancouver,Vancouver,CA,10,October,17,4,4,2,7,1,mex-pac:6;hawaii:3;south-am:1,mex-pac
+vancouver,Vancouver,CA,11,November,1,0,1,0,0,0,hawaii:1,hawaii
+venice,Venice,IT,3,March,3,0,1,2,0,2,med-east:3,med-east
+venice,Venice,IT,4,April,14,4,6,3,1,8,med-east:14,med-east
+venice,Venice,IT,5,May,27,0,20,6,1,20,med-east:27,med-east
+venice,Venice,IT,6,June,29,0,23,4,2,20,med-east:26;med-west:3,med-east
+venice,Venice,IT,7,July,27,0,22,5,0,24,med-east:27,med-east
+venice,Venice,IT,8,August,31,0,23,7,1,23,med-east:30;transat:1,med-east
+venice,Venice,IT,9,September,22,0,19,3,0,17,med-east:22,med-east
+venice,Venice,IT,10,October,21,0,13,4,4,9,med-east:21,med-east
+venice,Venice,IT,11,November,4,0,0,4,0,3,med-east:4,med-east
+venice,Venice,IT,12,December,4,0,0,4,0,3,med-east:4,med-east
+warnemunde,Warnemünde (Rostock),DE,5,May,3,0,1,2,0,2,baltic:3,baltic
+warnemunde,Warnemünde (Rostock),DE,6,June,7,1,4,2,0,6,norway:5;baltic:2,norway
+warnemunde,Warnemünde (Rostock),DE,7,July,9,0,5,4,0,7,norway:5;baltic:4,norway
+warnemunde,Warnemünde (Rostock),DE,8,August,10,0,5,5,0,10,norway:8;baltic:2,norway
+warnemunde,Warnemünde (Rostock),DE,9,September,5,0,2,3,0,5,baltic:3;norway:2,baltic
+warnemunde,Warnemünde (Rostock),DE,10,October,1,0,0,1,0,0,med-west:1,med-west
